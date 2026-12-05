@@ -1,0 +1,475 @@
+pedido_id,data,cliente_id,cidade,regiao,produto_id,sacos,peso_kg,valor_venda,veiculo_id,motorista_id,km_ida_volta,horas_ida,litros_diesel,custo_combustivel,ocupacao_furgao_pct,volta_vazia,status
+PED00001,2026-09-01,C014,Poços de Caldas,Sul de Minas,P03,37,740,7026.3,V04,M04,870.6,7.78,116.1,719.7,49.3,sim,entregue com atraso
+PED00002,2026-09-01,C004,Betim,Central,P01,32,480,3836.8,V03,M03,41.0,0.6,4.6,28.24,40.0,sim,entregue no prazo
+PED00003,2026-09-01,C009,Barbacena,Campo das Vertentes,P03,15,300,2848.5,V04,M04,378.2,4.07,50.4,312.65,20.0,sim,entregue no prazo
+PED00004,2026-09-01,C001,Varginha,Sul de Minas,P01,9,135,1079.1,V02,M02,607.4,5.97,75.9,470.74,9.0,sim,entregue no prazo
+PED00005,2026-09-01,C038,Uberlândia,Triângulo Mineiro,P05,14,140,1748.6,V04,M04,1196.0,10.33,159.5,988.69,9.3,sim,entregue no prazo
+PED00006,2026-09-01,C058,Governador Valadares,Vale do Rio Doce,P01,27,405,3237.3,V02,M02,655.2,6.55,81.9,507.78,27.0,sim,entregue no prazo
+PED00007,2026-09-02,C050,Governador Valadares,Vale do Rio Doce,P05,31,310,3871.9,V02,M02,644.2,6.77,80.5,499.26,20.7,sim,entregue no prazo
+PED00008,2026-09-02,C011,Patos de Minas,Alto Paranaíba,P02,31,310,3096.9,V01,M01,783.8,6.96,92.2,571.71,20.7,sim,entregue com atraso
+PED00009,2026-09-02,C051,Patos de Minas,Alto Paranaíba,P04,20,200,2198.0,V03,M03,771.8,6.84,85.8,531.68,16.7,sim,entregue no prazo
+PED00010,2026-09-02,C025,Ipatinga,Vale do Aço,P01,35,525,4196.5,V02,M02,430.4,4.05,53.8,333.56,35.0,sim,entregue com atraso
+PED00011,2026-09-02,C023,Poços de Caldas,Sul de Minas,P03,19,380,3608.1,V02,M02,863.0,7.42,107.9,668.83,25.3,sim,entregue no prazo
+PED00012,2026-09-02,C022,Divinópolis,Oeste,P03,9,180,1709.1,V03,M03,233.6,2.6,26.0,160.92,15.0,sim,entregue no prazo
+PED00013,2026-09-03,C054,Belo Horizonte,Central,P05,26,260,3247.4,V01,M01,29.6,0.6,3.5,21.59,17.3,sim,devolvido
+PED00014,2026-09-03,C012,Uberaba,Triângulo Mineiro,P05,21,210,2622.9,V01,M01,1058.4,9.16,124.5,772.01,14.0,sim,entregue no prazo
+PED00015,2026-09-03,C047,Divinópolis,Oeste,P03,32,640,6076.8,V01,M01,226.4,2.59,26.6,165.14,42.7,sim,entregue no prazo
+PED00016,2026-09-03,C017,Varginha,Sul de Minas,P01,32,480,3836.8,V01,M01,596.0,5.84,70.1,434.73,32.0,sim,entregue no prazo
+PED00017,2026-09-03,C044,Ipatinga,Vale do Aço,P02,28,280,2797.2,V04,M04,428.8,3.86,57.2,354.47,18.7,sim,entregue no prazo
+PED00018,2026-09-03,C022,Divinópolis,Oeste,P05,25,250,3122.5,V01,M01,233.6,3.08,27.5,170.39,16.7,sim,entregue no prazo
+PED00019,2026-09-03,C020,Juiz de Fora,Zona da Mata,P04,25,250,2747.5,V04,M04,566.2,5.82,75.5,468.06,16.7,sim,entregue no prazo
+PED00020,2026-09-03,C013,Ipatinga,Vale do Aço,P04,29,290,3187.1,V02,M02,434.4,4.62,54.3,336.66,19.3,sim,entregue no prazo
+PED00021,2026-09-03,C036,Montes Claros,Norte de Minas,P01,24,360,2877.6,V03,M03,932.4,8.24,103.6,642.32,30.0,sim,entregue no prazo
+PED00022,2026-09-04,C042,Divinópolis,Oeste,P03,34,680,6456.6,V04,M04,241.0,2.78,32.1,199.23,45.3,sim,entregue no prazo
+PED00023,2026-09-04,C031,Varginha,Sul de Minas,P02,10,100,999.0,V03,M03,596.2,5.84,66.2,410.72,8.3,sim,entregue no prazo
+PED00024,2026-09-04,C022,Divinópolis,Oeste,P01,20,300,2398.0,V03,M03,233.6,2.44,26.0,160.92,25.0,sim,entregue no prazo
+PED00025,2026-09-04,C002,Uberlândia,Triângulo Mineiro,P01,20,300,2398.0,V04,M04,1184.2,10.86,157.9,978.94,20.0,sim,entregue no prazo
+PED00026,2026-09-04,C030,Juiz de Fora,Zona da Mata,P04,17,170,1868.3,V04,M04,570.4,5.6,76.1,471.53,11.3,sim,entregue no prazo
+PED00027,2026-09-04,C042,Divinópolis,Oeste,P01,11,165,1318.9,V04,M04,241.0,2.49,32.1,199.23,11.0,sim,entregue no prazo
+PED00028,2026-09-04,C045,Betim,Central,P05,34,340,4246.6,V01,M01,49.8,1.34,5.9,36.32,22.7,sim,entregue com atraso
+PED00029,2026-09-04,C008,Belo Horizonte,Central,P04,13,130,1428.7,V04,M04,23.8,1.27,3.2,19.67,8.7,sim,devolvido
+PED00030,2026-09-05,C021,Varginha,Sul de Minas,P04,37,370,4066.3,V04,M04,595.6,6.24,79.4,492.36,24.7,sim,entregue no prazo
+PED00031,2026-09-05,C058,Governador Valadares,Vale do Rio Doce,P02,35,350,3496.5,V04,M04,655.2,6.0,87.4,541.63,23.3,sim,entregue no prazo
+PED00032,2026-09-05,C041,Patos de Minas,Alto Paranaíba,P03,38,760,7216.2,V04,M04,781.2,7.52,104.2,645.79,50.7,sim,entregue no prazo
+PED00033,2026-09-05,C005,Conselheiro Lafaiete,Campo das Vertentes,P03,20,400,3798.0,V03,M03,215.0,2.43,23.9,148.11,33.3,sim,entregue com atraso
+PED00034,2026-09-07,C009,Barbacena,Campo das Vertentes,P02,19,190,1898.1,V04,M04,378.2,4.25,50.4,312.65,12.7,sim,entregue no prazo
+PED00035,2026-09-07,C005,Conselheiro Lafaiete,Campo das Vertentes,P04,31,310,3406.9,V03,M03,215.0,2.7,23.9,148.11,25.8,sim,entregue no prazo
+PED00036,2026-09-07,C014,Poços de Caldas,Sul de Minas,P04,29,290,3187.1,V01,M01,870.6,8.57,102.4,635.03,19.3,sim,entregue no prazo
+PED00037,2026-09-07,C025,Ipatinga,Vale do Aço,P04,5,50,549.5,V03,M03,430.4,4.17,47.8,296.5,4.2,sim,entregue no prazo
+PED00038,2026-09-08,C035,Betim,Central,P05,19,190,2373.1,V04,M04,43.0,0.84,5.7,35.55,12.7,sim,entregue no prazo
+PED00039,2026-09-08,C002,Uberlândia,Triângulo Mineiro,P04,26,260,2857.4,V04,M04,1184.2,11.01,157.9,978.94,17.3,sim,entregue no prazo
+PED00040,2026-09-08,C059,Varginha,Sul de Minas,P02,39,390,3896.1,V01,M01,596.6,6.35,70.2,435.17,26.0,sim,entregue no prazo
+PED00041,2026-09-08,C043,Uberaba,Triângulo Mineiro,P01,10,150,1199.0,V04,M04,1063.4,9.24,141.8,879.08,10.0,sim,entregue no prazo
+PED00042,2026-09-08,C004,Betim,Central,P03,29,580,5507.1,V03,M03,41.0,0.82,4.6,28.24,48.3,sim,entregue no prazo
+PED00043,2026-09-08,C049,Ouro Preto,Central,P04,22,220,2417.8,V04,M04,205.0,2.24,27.3,169.47,14.7,sim,entregue no prazo
+PED00044,2026-09-08,C002,Uberlândia,Triângulo Mineiro,P05,8,80,999.2,V03,M03,1184.2,10.36,131.6,815.78,6.7,sim,entregue no prazo
+PED00045,2026-09-09,C003,Divinópolis,Oeste,P01,20,300,2398.0,V02,M02,242.6,3.31,30.3,188.02,20.0,sim,entregue no prazo
+PED00046,2026-09-09,C016,Ouro Preto,Central,P02,35,350,3496.5,V01,M01,199.2,2.59,23.4,145.3,23.3,sim,entregue no prazo
+PED00047,2026-09-09,C045,Betim,Central,P03,28,560,5317.2,V02,M02,49.8,1.4,6.2,38.59,37.3,sim,entregue com atraso
+PED00048,2026-09-09,C046,Teófilo Otoni,Vale do Mucuri,P01,15,225,1798.5,V03,M03,917.8,7.99,102.0,632.26,18.8,sim,entregue no prazo
+PED00049,2026-09-09,C020,Juiz de Fora,Zona da Mata,P05,29,290,3622.1,V04,M04,566.2,6.14,75.5,468.06,19.3,sim,entregue no prazo
+PED00050,2026-09-09,C038,Uberlândia,Triângulo Mineiro,P02,11,110,1098.9,V03,M03,1196.0,11.27,132.9,823.91,9.2,sim,entregue no prazo
+PED00051,2026-09-09,C008,Belo Horizonte,Central,P05,7,70,874.3,V03,M03,23.8,1.09,2.6,16.4,5.8,sim,entregue no prazo
+PED00052,2026-09-09,C005,Conselheiro Lafaiete,Campo das Vertentes,P05,26,260,3247.4,V01,M01,215.0,3.1,25.3,156.82,17.3,sim,entregue no prazo
+PED00053,2026-09-09,C007,Belo Horizonte,Central,P04,28,280,3077.2,V04,M04,35.8,1.42,4.8,29.59,18.7,sim,entregue no prazo
+PED00054,2026-09-10,C034,Sete Lagoas,Central,P03,39,780,7406.1,V04,M04,142.6,1.99,19.0,117.88,52.0,sim,entregue no prazo
+PED00055,2026-09-10,C038,Uberlândia,Triângulo Mineiro,P03,25,500,4747.5,V02,M02,1196.0,11.25,149.5,926.9,33.3,sim,entregue no prazo
+PED00056,2026-09-10,C057,Sete Lagoas,Central,P04,20,200,2198.0,V04,M04,143.4,2.14,19.1,118.54,13.3,sim,entregue no prazo
+PED00057,2026-09-10,C022,Divinópolis,Oeste,P01,36,540,4316.4,V03,M03,233.6,2.38,26.0,160.92,45.0,sim,entregue no prazo
+PED00058,2026-09-10,C052,Conselheiro Lafaiete,Campo das Vertentes,P03,26,520,4937.4,V03,M03,220.2,3.18,24.5,151.69,43.3,sim,entregue no prazo
+PED00059,2026-09-10,C018,Sete Lagoas,Central,P05,5,50,624.5,V02,M02,142.0,1.49,17.8,110.05,3.3,sim,entregue no prazo
+PED00060,2026-09-10,C032,Ipatinga,Vale do Aço,P05,20,200,2498.0,V04,M04,436.4,4.68,58.2,360.76,13.3,sim,entregue no prazo
+PED00061,2026-09-10,C051,Patos de Minas,Alto Paranaíba,P01,10,150,1199.0,V03,M03,771.8,6.92,85.8,531.68,12.5,sim,entregue no prazo
+PED00062,2026-09-10,C020,Juiz de Fora,Zona da Mata,P05,28,280,3497.2,V04,M04,566.2,5.64,75.5,468.06,18.7,sim,entregue no prazo
+PED00063,2026-09-11,C036,Montes Claros,Norte de Minas,P03,27,540,5127.3,V04,M04,932.4,8.32,124.3,770.78,36.0,sim,entregue no prazo
+PED00064,2026-09-11,C008,Belo Horizonte,Central,P02,25,250,2497.5,V01,M01,23.8,1.36,2.8,17.36,16.7,sim,entregue com atraso
+PED00065,2026-09-11,C045,Betim,Central,P02,17,170,1698.3,V02,M02,49.8,1.58,6.2,38.59,11.3,sim,entregue no prazo
+PED00066,2026-09-11,C038,Uberlândia,Triângulo Mineiro,P05,23,230,2872.7,V01,M01,1196.0,11.25,140.7,872.38,15.3,sim,entregue no prazo
+PED00067,2026-09-11,C024,Varginha,Sul de Minas,P02,24,240,2397.6,V01,M01,604.8,6.16,71.2,441.15,16.0,sim,entregue no prazo
+PED00068,2026-09-11,C003,Divinópolis,Oeste,P01,40,600,4796.0,V03,M03,242.6,3.13,27.0,167.12,50.0,sim,entregue no prazo
+PED00069,2026-09-11,C056,Betim,Central,P04,11,110,1208.9,V01,M01,37.2,1.26,4.4,27.13,7.3,sim,entregue no prazo
+PED00070,2026-09-11,C029,Belo Horizonte,Central,P03,16,320,3038.4,V01,M01,38.4,0.85,4.5,28.01,21.3,sim,entregue com atraso
+PED00071,2026-09-11,C008,Belo Horizonte,Central,P01,30,450,3597.0,V04,M04,23.8,0.49,3.2,19.67,30.0,sim,entregue no prazo
+PED00072,2026-09-12,C010,Betim,Central,P02,24,240,2397.6,V01,M01,42.6,1.85,5.0,31.07,16.0,sim,entregue no prazo
+PED00073,2026-09-12,C049,Ouro Preto,Central,P04,19,190,2088.1,V04,M04,205.0,2.49,27.3,169.47,12.7,sim,entregue no prazo
+PED00074,2026-09-14,C028,Ouro Preto,Central,P03,8,160,1519.2,V01,M01,210.6,3.19,24.8,153.61,10.7,sim,entregue no prazo
+PED00075,2026-09-14,C014,Poços de Caldas,Sul de Minas,P03,10,200,1899.0,V02,M02,870.6,7.77,108.8,674.72,13.3,sim,entregue no prazo
+PED00076,2026-09-14,C011,Patos de Minas,Alto Paranaíba,P01,31,465,3716.9,V04,M04,783.8,7.63,104.5,647.94,31.0,sim,entregue no prazo
+PED00077,2026-09-14,C003,Divinópolis,Oeste,P02,23,230,2297.7,V03,M03,242.6,3.14,27.0,167.12,19.2,sim,entregue no prazo
+PED00078,2026-09-14,C044,Ipatinga,Vale do Aço,P02,21,210,2097.9,V02,M02,428.8,4.33,53.6,332.32,14.0,sim,entregue no prazo
+PED00079,2026-09-14,C042,Divinópolis,Oeste,P02,22,220,2197.8,V02,M02,241.0,2.3,30.1,186.78,14.7,sim,entregue no prazo
+PED00080,2026-09-14,C020,Juiz de Fora,Zona da Mata,P05,23,230,2872.7,V04,M04,566.2,5.08,75.5,468.06,15.3,sim,entregue no prazo
+PED00081,2026-09-14,C045,Betim,Central,P04,22,220,2417.8,V04,M04,49.8,1.18,6.6,41.17,14.7,sim,entregue no prazo
+PED00082,2026-09-15,C048,Betim,Central,P03,21,420,3987.9,V01,M01,50.8,0.74,6.0,37.05,28.0,sim,entregue com atraso
+PED00083,2026-09-15,C054,Belo Horizonte,Central,P05,6,60,749.4,V03,M03,29.6,1.2,3.3,20.39,5.0,sim,entregue no prazo
+PED00084,2026-09-15,C012,Uberaba,Triângulo Mineiro,P04,38,380,4176.2,V04,M04,1058.4,10.21,141.1,874.94,25.3,sim,entregue no prazo
+PED00085,2026-09-15,C038,Uberlândia,Triângulo Mineiro,P04,36,360,3956.4,V01,M01,1196.0,10.78,140.7,872.38,24.0,sim,entregue no prazo
+PED00086,2026-09-15,C021,Varginha,Sul de Minas,P01,15,225,1798.5,V03,M03,595.6,5.7,66.2,410.3,18.8,sim,entregue no prazo
+PED00087,2026-09-15,C043,Uberaba,Triângulo Mineiro,P04,40,400,4396.0,V01,M01,1063.4,9.65,125.1,775.66,26.7,sim,entregue no prazo
+PED00088,2026-09-15,C021,Varginha,Sul de Minas,P01,30,450,3597.0,V01,M01,595.6,6.02,70.1,434.44,30.0,sim,entregue no prazo
+PED00089,2026-09-16,C004,Betim,Central,P02,38,380,3796.2,V03,M03,41.0,1.35,4.6,28.24,31.7,sim,entregue no prazo
+PED00090,2026-09-16,C029,Belo Horizonte,Central,P01,18,270,2158.2,V03,M03,38.4,1.23,4.3,26.45,22.5,sim,entregue com atraso
+PED00091,2026-09-16,C029,Belo Horizonte,Central,P04,12,120,1318.8,V01,M01,38.4,1.79,4.5,28.01,8.0,sim,entregue no prazo
+PED00092,2026-09-16,C016,Ouro Preto,Central,P02,24,240,2397.6,V01,M01,199.2,2.58,23.4,145.3,16.0,sim,entregue no prazo
+PED00093,2026-09-16,C054,Belo Horizonte,Central,P01,34,510,4076.6,V01,M01,29.6,1.29,3.5,21.59,34.0,sim,entregue no prazo
+PED00094,2026-09-16,C060,Belo Horizonte,Central,P03,37,740,7026.3,V03,M03,26.4,0.96,2.9,18.19,61.7,sim,entregue no prazo
+PED00095,2026-09-16,C031,Varginha,Sul de Minas,P02,34,340,3396.6,V02,M02,596.2,5.67,74.5,462.06,22.7,sim,entregue com atraso
+PED00096,2026-09-17,C048,Betim,Central,P02,9,90,899.1,V03,M03,50.8,1.63,5.6,35.0,7.5,sim,entregue com atraso
+PED00097,2026-09-17,C022,Divinópolis,Oeste,P05,22,220,2747.8,V01,M01,233.6,2.51,27.5,170.39,14.7,sim,entregue no prazo
+PED00098,2026-09-17,C038,Uberlândia,Triângulo Mineiro,P05,36,360,4496.4,V02,M02,1196.0,10.75,149.5,926.9,24.0,sim,entregue no prazo
+PED00099,2026-09-17,C022,Divinópolis,Oeste,P05,39,390,4871.1,V04,M04,233.6,2.74,31.1,193.11,26.0,sim,entregue no prazo
+PED00100,2026-09-17,C013,Ipatinga,Vale do Aço,P02,29,290,2897.1,V02,M02,434.4,4.93,54.3,336.66,19.3,sim,entregue no prazo
+PED00101,2026-09-17,C021,Varginha,Sul de Minas,P04,29,290,3187.1,V04,M04,595.6,6.45,79.4,492.36,19.3,sim,entregue no prazo
+PED00102,2026-09-17,C042,Divinópolis,Oeste,P02,36,360,3596.4,V01,M01,241.0,2.37,28.4,175.79,24.0,sim,entregue com atraso
+PED00103,2026-09-17,C022,Divinópolis,Oeste,P01,33,495,3956.7,V01,M01,233.6,2.83,27.5,170.39,33.0,sim,entregue no prazo
+PED00104,2026-09-18,C010,Betim,Central,P04,14,140,1538.6,V01,M01,42.6,1.17,5.0,31.07,9.3,sim,entregue com atraso
+PED00105,2026-09-18,C022,Divinópolis,Oeste,P05,30,300,3747.0,V01,M01,233.6,3.25,27.5,170.39,20.0,sim,entregue com atraso
+PED00106,2026-09-18,C055,Formiga,Oeste,P05,29,290,3622.1,V03,M03,393.8,4.3,43.8,271.28,24.2,sim,entregue com atraso
+PED00107,2026-09-18,C032,Ipatinga,Vale do Aço,P05,7,70,874.3,V01,M01,436.4,4.14,51.3,318.32,4.7,sim,entregue no prazo
+PED00108,2026-09-18,C019,Conselheiro Lafaiete,Campo das Vertentes,P02,10,100,999.0,V04,M04,215.4,3.27,28.7,178.06,6.7,sim,entregue no prazo
+PED00109,2026-09-18,C046,Teófilo Otoni,Vale do Mucuri,P01,33,495,3956.7,V02,M02,917.8,8.75,114.7,711.29,33.0,sim,entregue com atraso
+PED00110,2026-09-18,C003,Divinópolis,Oeste,P03,8,160,1519.2,V03,M03,242.6,2.69,27.0,167.12,13.3,sim,entregue no prazo
+PED00111,2026-09-18,C016,Ouro Preto,Central,P05,31,310,3871.9,V02,M02,199.2,2.08,24.9,154.38,20.7,sim,entregue no prazo
+PED00112,2026-09-18,C056,Betim,Central,P04,20,200,2198.0,V04,M04,37.2,1.7,5.0,30.75,13.3,sim,entregue no prazo
+PED00113,2026-09-19,C041,Patos de Minas,Alto Paranaíba,P03,34,680,6456.6,V03,M03,781.2,7.58,86.8,538.16,56.7,sim,entregue com atraso
+PED00114,2026-09-19,C030,Juiz de Fora,Zona da Mata,P03,39,780,7406.1,V02,M02,570.4,5.05,71.3,442.06,52.0,sim,entregue com atraso
+PED00115,2026-09-19,C038,Uberlândia,Triângulo Mineiro,P03,32,640,6076.8,V03,M03,1196.0,10.76,132.9,823.91,53.3,sim,entregue no prazo
+PED00116,2026-09-21,C055,Formiga,Oeste,P04,11,110,1208.9,V02,M02,393.8,3.98,49.2,305.19,7.3,sim,entregue no prazo
+PED00117,2026-09-21,C019,Conselheiro Lafaiete,Campo das Vertentes,P03,6,120,1139.4,V04,M04,215.4,2.35,28.7,178.06,8.0,sim,entregue no prazo
+PED00118,2026-09-21,C044,Ipatinga,Vale do Aço,P01,36,540,4316.4,V03,M03,428.8,4.78,47.6,295.4,45.0,sim,entregue no prazo
+PED00119,2026-09-21,C052,Conselheiro Lafaiete,Campo das Vertentes,P03,19,380,3608.1,V02,M02,220.2,2.84,27.5,170.66,25.3,sim,entregue no prazo
+PED00120,2026-09-21,C047,Divinópolis,Oeste,P02,11,110,1098.9,V01,M01,226.4,2.49,26.6,165.14,7.3,sim,entregue no prazo
+PED00121,2026-09-21,C038,Uberlândia,Triângulo Mineiro,P03,13,260,2468.7,V01,M01,1196.0,11.35,140.7,872.38,17.3,sim,entregue no prazo
+PED00122,2026-09-21,C027,Divinópolis,Oeste,P02,17,170,1698.3,V02,M02,230.6,3.14,28.8,178.72,11.3,sim,entregue com atraso
+PED00123,2026-09-22,C034,Sete Lagoas,Central,P05,22,220,2747.8,V02,M02,142.6,1.72,17.8,110.52,14.7,sim,entregue no prazo
+PED00124,2026-09-22,C031,Varginha,Sul de Minas,P03,26,520,4937.4,V01,M01,596.2,5.78,70.1,434.88,34.7,sim,entregue no prazo
+PED00125,2026-09-22,C049,Ouro Preto,Central,P02,30,300,2997.0,V03,M03,205.0,2.03,22.8,141.22,25.0,sim,entregue no prazo
+PED00126,2026-09-22,C017,Varginha,Sul de Minas,P05,12,120,1498.8,V04,M04,596.0,5.65,79.5,492.69,8.0,sim,entregue no prazo
+PED00127,2026-09-22,C017,Varginha,Sul de Minas,P05,29,290,3622.1,V03,M03,596.0,5.31,66.2,410.58,24.2,sim,entregue no prazo
+PED00128,2026-09-22,C002,Uberlândia,Triângulo Mineiro,P05,40,400,4996.0,V03,M03,1184.2,11.26,131.6,815.78,33.3,sim,entregue no prazo
+PED00129,2026-09-23,C041,Patos de Minas,Alto Paranaíba,P04,24,240,2637.6,V04,M04,781.2,6.86,104.2,645.79,16.0,sim,entregue no prazo
+PED00130,2026-09-23,C003,Divinópolis,Oeste,P03,36,720,6836.4,V01,M01,242.6,2.35,28.5,176.96,48.0,sim,entregue com atraso
+PED00131,2026-09-23,C009,Barbacena,Campo das Vertentes,P04,34,340,3736.6,V03,M03,378.2,4.22,42.0,260.54,28.3,sim,entregue no prazo
+PED00132,2026-09-23,C035,Betim,Central,P04,14,140,1538.6,V04,M04,43.0,1.41,5.7,35.55,9.3,sim,entregue no prazo
+PED00133,2026-09-24,C027,Divinópolis,Oeste,P03,7,140,1329.3,V03,M03,230.6,2.4,25.6,158.86,11.7,sim,entregue no prazo
+PED00134,2026-09-24,C016,Ouro Preto,Central,P03,11,220,2088.9,V03,M03,199.2,2.57,22.1,137.23,18.3,sim,devolvido
+PED00135,2026-09-24,C023,Poços de Caldas,Sul de Minas,P01,30,450,3597.0,V03,M03,863.0,7.64,95.9,594.51,37.5,sim,entregue no prazo
+PED00136,2026-09-24,C055,Formiga,Oeste,P04,10,100,1099.0,V02,M02,393.8,4.32,49.2,305.19,6.7,sim,entregue no prazo
+PED00137,2026-09-24,C002,Uberlândia,Triângulo Mineiro,P01,26,390,3117.4,V02,M02,1184.2,11.35,148.0,917.76,26.0,sim,entregue no prazo
+PED00138,2026-09-24,C014,Poços de Caldas,Sul de Minas,P01,40,600,4796.0,V02,M02,870.6,8.22,108.8,674.72,40.0,sim,entregue no prazo
+PED00139,2026-09-24,C015,Ouro Preto,Central,P03,14,280,2658.6,V01,M01,191.4,2.16,22.5,139.61,18.7,sim,devolvido
+PED00140,2026-09-24,C009,Barbacena,Campo das Vertentes,P05,21,210,2622.9,V02,M02,378.2,3.49,47.3,293.11,14.0,sim,entregue com atraso
+PED00141,2026-09-25,C001,Varginha,Sul de Minas,P03,20,400,3798.0,V03,M03,607.4,5.28,67.5,418.43,33.3,sim,entregue no prazo
+PED00142,2026-09-25,C009,Barbacena,Campo das Vertentes,P04,38,380,4176.2,V01,M01,378.2,4.32,44.5,275.86,25.3,sim,entregue no prazo
+PED00143,2026-09-25,C050,Governador Valadares,Vale do Rio Doce,P03,37,740,7026.3,V01,M01,644.2,6.16,75.8,469.89,49.3,sim,entregue no prazo
+PED00144,2026-09-25,C040,Varginha,Sul de Minas,P01,38,570,4556.2,V03,M03,601.4,5.81,66.8,414.3,47.5,sim,entregue com atraso
+PED00145,2026-09-25,C004,Betim,Central,P04,30,300,3297.0,V04,M04,41.0,1.43,5.5,33.89,20.0,sim,entregue no prazo
+PED00146,2026-09-26,C005,Conselheiro Lafaiete,Campo das Vertentes,P01,25,375,2997.5,V02,M02,215.0,2.08,26.9,166.62,25.0,sim,entregue no prazo
+PED00147,2026-09-26,C041,Patos de Minas,Alto Paranaíba,P05,40,400,4996.0,V03,M03,781.2,7.21,86.8,538.16,33.3,sim,entregue no prazo
+PED00148,2026-09-26,C019,Conselheiro Lafaiete,Campo das Vertentes,P04,37,370,4066.3,V04,M04,215.4,2.12,28.7,178.06,24.7,sim,entregue no prazo
+PED00149,2026-09-28,C042,Divinópolis,Oeste,P05,18,180,2248.2,V04,M04,241.0,2.8,32.1,199.23,12.0,sim,entregue no prazo
+PED00150,2026-09-28,C022,Divinópolis,Oeste,P04,30,300,3297.0,V04,M04,233.6,3.1,31.1,193.11,20.0,sim,entregue no prazo
+PED00151,2026-09-28,C021,Varginha,Sul de Minas,P03,28,560,5317.2,V02,M02,595.6,6.06,74.5,461.59,37.3,sim,entregue no prazo
+PED00152,2026-09-28,C006,Divinópolis,Oeste,P01,10,150,1199.0,V04,M04,241.6,2.34,32.2,199.72,10.0,sim,entregue no prazo
+PED00153,2026-09-28,C052,Conselheiro Lafaiete,Campo das Vertentes,P02,40,400,3996.0,V01,M01,220.2,2.8,25.9,160.62,26.7,sim,entregue no prazo
+PED00154,2026-09-28,C022,Divinópolis,Oeste,P01,31,465,3716.9,V03,M03,233.6,3.28,26.0,160.92,38.8,sim,entregue com atraso
+PED00155,2026-09-28,C028,Ouro Preto,Central,P01,23,345,2757.7,V03,M03,210.6,2.41,23.4,145.08,28.7,sim,entregue no prazo
+PED00156,2026-09-28,C014,Poços de Caldas,Sul de Minas,P02,35,350,3496.5,V02,M02,870.6,8.56,108.8,674.72,23.3,sim,entregue no prazo
+PED00157,2026-09-28,C036,Montes Claros,Norte de Minas,P03,12,240,2278.8,V03,M03,932.4,8.72,103.6,642.32,20.0,sim,entregue no prazo
+PED00158,2026-09-29,C050,Governador Valadares,Vale do Rio Doce,P05,40,400,4996.0,V01,M01,644.2,6.36,75.8,469.89,26.7,sim,entregue no prazo
+PED00159,2026-09-29,C045,Betim,Central,P03,6,120,1139.4,V02,M02,49.8,0.97,6.2,38.59,8.0,sim,entregue no prazo
+PED00160,2026-09-29,C059,Varginha,Sul de Minas,P03,27,540,5127.3,V01,M01,596.6,5.41,70.2,435.17,36.0,sim,entregue no prazo
+PED00161,2026-09-29,C043,Uberaba,Triângulo Mineiro,P04,9,90,989.1,V02,M02,1063.4,10.02,132.9,824.14,6.0,sim,devolvido
+PED00162,2026-09-29,C006,Divinópolis,Oeste,P05,18,180,2248.2,V04,M04,241.6,2.76,32.2,199.72,12.0,sim,entregue no prazo
+PED00163,2026-09-29,C024,Varginha,Sul de Minas,P03,25,500,4747.5,V01,M01,604.8,6.39,71.2,441.15,33.3,sim,entregue no prazo
+PED00164,2026-09-29,C049,Ouro Preto,Central,P05,8,80,999.2,V01,M01,205.0,2.26,24.1,149.53,5.3,sim,entregue no prazo
+PED00165,2026-09-29,C032,Ipatinga,Vale do Aço,P05,33,330,4121.7,V04,M04,436.4,4.19,58.2,360.76,22.0,sim,entregue no prazo
+PED00166,2026-09-30,C023,Poços de Caldas,Sul de Minas,P04,12,120,1318.8,V03,M03,863.0,8.27,95.9,594.51,10.0,sim,entregue no prazo
+PED00167,2026-09-30,C034,Sete Lagoas,Central,P03,7,140,1329.3,V02,M02,142.6,1.9,17.8,110.52,9.3,sim,entregue no prazo
+PED00168,2026-09-30,C001,Varginha,Sul de Minas,P02,24,240,2397.6,V02,M02,607.4,6.26,75.9,470.74,16.0,sim,entregue no prazo
+PED00169,2026-09-30,C019,Conselheiro Lafaiete,Campo das Vertentes,P03,12,240,2278.8,V01,M01,215.4,2.64,25.3,157.12,16.0,sim,entregue no prazo
+PED00170,2026-10-01,C025,Ipatinga,Vale do Aço,P05,19,190,2373.1,V03,M03,430.4,3.88,47.8,296.5,15.8,sim,entregue com atraso
+PED00171,2026-10-01,C003,Divinópolis,Oeste,P04,6,60,659.4,V04,M04,242.6,3.42,32.3,200.55,4.0,sim,entregue com atraso
+PED00172,2026-10-01,C037,Varginha,Sul de Minas,P04,30,300,3297.0,V04,M04,606.4,5.63,80.9,501.29,20.0,sim,entregue no prazo
+PED00173,2026-10-01,C021,Varginha,Sul de Minas,P02,34,340,3396.6,V03,M03,595.6,5.28,66.2,410.3,28.3,sim,entregue no prazo
+PED00174,2026-10-01,C016,Ouro Preto,Central,P04,30,300,3297.0,V01,M01,199.2,2.37,23.4,145.3,20.0,sim,entregue no prazo
+PED00175,2026-10-02,C015,Ouro Preto,Central,P03,15,300,2848.5,V01,M01,191.4,2.46,22.5,139.61,20.0,sim,entregue no prazo
+PED00176,2026-10-02,C033,Teófilo Otoni,Vale do Mucuri,P02,27,270,2697.3,V03,M03,917.8,8.79,102.0,632.26,22.5,sim,entregue no prazo
+PED00177,2026-10-02,C053,Sete Lagoas,Central,P02,20,200,1998.0,V01,M01,150.2,1.64,17.7,109.56,13.3,sim,entregue no prazo
+PED00178,2026-10-02,C039,Divinópolis,Oeste,P02,9,90,899.1,V02,M02,237.0,3.41,29.6,183.68,6.0,sim,entregue no prazo
+PED00179,2026-10-02,C030,Juiz de Fora,Zona da Mata,P05,33,330,4121.7,V03,M03,570.4,6.08,63.4,392.94,27.5,sim,entregue no prazo
+PED00180,2026-10-02,C010,Betim,Central,P04,9,90,989.1,V04,M04,42.6,1.13,5.7,35.22,6.0,sim,entregue no prazo
+PED00181,2026-10-03,C038,Uberlândia,Triângulo Mineiro,P01,27,405,3237.3,V01,M01,1196.0,10.57,140.7,872.38,27.0,sim,entregue no prazo
+PED00182,2026-10-03,C004,Betim,Central,P03,23,460,4367.7,V01,M01,41.0,1.38,4.8,29.91,30.7,sim,devolvido
+PED00183,2026-10-03,C006,Divinópolis,Oeste,P05,37,370,4621.3,V04,M04,241.6,2.81,32.2,199.72,24.7,sim,entregue no prazo
+PED00184,2026-10-05,C058,Governador Valadares,Vale do Rio Doce,P01,33,495,3956.7,V02,M02,655.2,6.08,81.9,507.78,33.0,sim,entregue no prazo
+PED00185,2026-10-05,C010,Betim,Central,P01,33,495,3956.7,V01,M01,42.6,1.61,5.0,31.07,33.0,sim,entregue no prazo
+PED00186,2026-10-05,C046,Teófilo Otoni,Vale do Mucuri,P01,37,555,4436.3,V02,M02,917.8,7.9,114.7,711.29,37.0,sim,entregue no prazo
+PED00187,2026-10-05,C029,Belo Horizonte,Central,P05,38,380,4746.2,V02,M02,38.4,0.99,4.8,29.76,25.3,sim,entregue com atraso
+PED00188,2026-10-05,C025,Ipatinga,Vale do Aço,P04,26,260,2857.4,V01,M01,430.4,4.81,50.6,313.94,17.3,sim,entregue no prazo
+PED00189,2026-10-05,C005,Conselheiro Lafaiete,Campo das Vertentes,P03,11,220,2088.9,V04,M04,215.0,2.36,28.7,177.73,14.7,sim,entregue no prazo
+PED00190,2026-10-05,C043,Uberaba,Triângulo Mineiro,P05,14,140,1748.6,V03,M03,1063.4,9.17,118.2,732.56,11.7,sim,entregue no prazo
+PED00191,2026-10-05,C059,Varginha,Sul de Minas,P03,24,480,4557.6,V04,M04,596.6,5.34,79.5,493.19,32.0,sim,entregue no prazo
+PED00192,2026-10-05,C006,Divinópolis,Oeste,P03,40,800,7596.0,V04,M04,241.6,3.05,32.2,199.72,53.3,sim,entregue no prazo
+PED00193,2026-10-06,C043,Uberaba,Triângulo Mineiro,P05,10,100,1249.0,V04,M04,1063.4,9.72,141.8,879.08,6.7,sim,entregue no prazo
+PED00194,2026-10-06,C020,Juiz de Fora,Zona da Mata,P02,18,180,1798.2,V03,M03,566.2,6.15,62.9,390.05,15.0,sim,entregue no prazo
+PED00195,2026-10-06,C015,Ouro Preto,Central,P02,14,140,1398.6,V01,M01,191.4,2.18,22.5,139.61,9.3,sim,entregue no prazo
+PED00196,2026-10-06,C033,Teófilo Otoni,Vale do Mucuri,P05,38,380,4746.2,V01,M01,917.8,8.71,108.0,669.45,25.3,sim,entregue com atraso
+PED00197,2026-10-06,C040,Varginha,Sul de Minas,P02,29,290,2897.1,V02,M02,601.4,5.42,75.2,466.08,19.3,sim,entregue no prazo
+PED00198,2026-10-07,C052,Conselheiro Lafaiete,Campo das Vertentes,P02,33,330,3296.7,V01,M01,220.2,2.57,25.9,160.62,22.0,sim,entregue no prazo
+PED00199,2026-10-07,C016,Ouro Preto,Central,P04,23,230,2527.7,V04,M04,199.2,2.16,26.6,164.67,15.3,sim,entregue no prazo
+PED00200,2026-10-07,C052,Conselheiro Lafaiete,Campo das Vertentes,P04,17,170,1868.3,V03,M03,220.2,2.92,24.5,151.69,14.2,sim,entregue no prazo
+PED00201,2026-10-07,C029,Belo Horizonte,Central,P04,23,230,2527.7,V04,M04,38.4,1.17,5.1,31.74,15.3,sim,entregue no prazo
+PED00202,2026-10-07,C011,Patos de Minas,Alto Paranaíba,P02,13,130,1298.7,V03,M03,783.8,6.8,87.1,539.95,10.8,sim,entregue no prazo
+PED00203,2026-10-07,C024,Varginha,Sul de Minas,P05,11,110,1373.9,V01,M01,604.8,5.61,71.2,441.15,7.3,sim,entregue no prazo
+PED00204,2026-10-07,C018,Sete Lagoas,Central,P04,37,370,4066.3,V02,M02,142.0,2.46,17.8,110.05,24.7,sim,entregue no prazo
+PED00205,2026-10-07,C059,Varginha,Sul de Minas,P02,33,330,3296.7,V03,M03,596.6,6.38,66.3,410.99,27.5,sim,entregue no prazo
+PED00206,2026-10-08,C033,Teófilo Otoni,Vale do Mucuri,P03,20,400,3798.0,V04,M04,917.8,9.14,122.4,758.71,26.7,sim,entregue no prazo
+PED00207,2026-10-08,C002,Uberlândia,Triângulo Mineiro,P03,11,220,2088.9,V03,M03,1184.2,11.1,131.6,815.78,18.3,sim,entregue no prazo
+PED00208,2026-10-08,C019,Conselheiro Lafaiete,Campo das Vertentes,P04,13,130,1428.7,V04,M04,215.4,2.58,28.7,178.06,8.7,sim,entregue no prazo
+PED00209,2026-10-08,C006,Divinópolis,Oeste,P01,21,315,2517.9,V02,M02,241.6,3.3,30.2,187.24,21.0,sim,entregue no prazo
+PED00210,2026-10-08,C047,Divinópolis,Oeste,P05,38,380,4746.2,V04,M04,226.4,2.23,30.2,187.16,25.3,sim,entregue no prazo
+PED00211,2026-10-08,C020,Juiz de Fora,Zona da Mata,P01,8,120,959.2,V02,M02,566.2,5.46,70.8,438.81,8.0,sim,entregue no prazo
+PED00212,2026-10-08,C030,Juiz de Fora,Zona da Mata,P01,12,180,1438.8,V04,M04,570.4,5.73,76.1,471.53,12.0,sim,entregue no prazo
+PED00213,2026-10-09,C037,Varginha,Sul de Minas,P02,14,140,1398.6,V03,M03,606.4,5.81,67.4,417.74,11.7,sim,entregue no prazo
+PED00214,2026-10-09,C016,Ouro Preto,Central,P05,31,310,3871.9,V02,M02,199.2,2.72,24.9,154.38,20.7,sim,entregue no prazo
+PED00215,2026-10-09,C024,Varginha,Sul de Minas,P01,38,570,4556.2,V01,M01,604.8,5.75,71.2,441.15,38.0,sim,entregue no prazo
+PED00216,2026-10-09,C041,Patos de Minas,Alto Paranaíba,P04,28,280,3077.2,V03,M03,781.2,7.68,86.8,538.16,23.3,sim,entregue no prazo
+PED00217,2026-10-09,C005,Conselheiro Lafaiete,Campo das Vertentes,P03,20,400,3798.0,V01,M01,215.0,2.99,25.3,156.82,26.7,sim,entregue no prazo
+PED00218,2026-10-09,C022,Divinópolis,Oeste,P02,7,70,699.3,V03,M03,233.6,2.86,26.0,160.92,5.8,sim,entregue no prazo
+PED00219,2026-10-09,C012,Uberaba,Triângulo Mineiro,P04,35,350,3846.5,V02,M02,1058.4,10.07,132.3,820.26,23.3,sim,entregue no prazo
+PED00220,2026-10-09,C050,Governador Valadares,Vale do Rio Doce,P04,7,70,769.3,V03,M03,644.2,5.83,71.6,443.78,5.8,sim,entregue no prazo
+PED00221,2026-10-10,C021,Varginha,Sul de Minas,P03,37,740,7026.3,V04,M04,595.6,6.45,79.4,492.36,49.3,sim,entregue no prazo
+PED00222,2026-10-10,C017,Varginha,Sul de Minas,P01,17,255,2038.3,V03,M03,596.0,5.63,66.2,410.58,21.2,sim,entregue no prazo
+PED00223,2026-10-12,C022,Divinópolis,Oeste,P03,12,240,2278.8,V03,M03,233.6,2.71,26.0,160.92,20.0,sim,entregue no prazo
+PED00224,2026-10-12,C029,Belo Horizonte,Central,P04,26,260,2857.4,V02,M02,38.4,1.17,4.8,29.76,17.3,sim,entregue no prazo
+PED00225,2026-10-12,C060,Belo Horizonte,Central,P05,22,220,2747.8,V01,M01,26.4,1.37,3.1,19.26,14.7,sim,entregue no prazo
+PED00226,2026-10-12,C039,Divinópolis,Oeste,P02,39,390,3896.1,V03,M03,237.0,2.59,26.3,163.27,32.5,sim,entregue no prazo
+PED00227,2026-10-12,C043,Uberaba,Triângulo Mineiro,P03,24,480,4557.6,V04,M04,1063.4,9.85,141.8,879.08,32.0,sim,entregue no prazo
+PED00228,2026-10-12,C045,Betim,Central,P04,27,270,2967.3,V04,M04,49.8,0.67,6.6,41.17,18.0,sim,entregue com atraso
+PED00229,2026-10-12,C023,Poços de Caldas,Sul de Minas,P05,32,320,3996.8,V03,M03,863.0,8.22,95.9,594.51,26.7,sim,entregue no prazo
+PED00230,2026-10-12,C004,Betim,Central,P01,30,450,3597.0,V03,M03,41.0,1.21,4.6,28.24,37.5,sim,entregue no prazo
+PED00231,2026-10-12,C011,Patos de Minas,Alto Paranaíba,P01,14,210,1678.6,V04,M04,783.8,6.78,104.5,647.94,14.0,sim,entregue no prazo
+PED00232,2026-10-13,C024,Varginha,Sul de Minas,P03,29,580,5507.1,V01,M01,604.8,6.03,71.2,441.15,38.7,sim,entregue no prazo
+PED00233,2026-10-13,C024,Varginha,Sul de Minas,P03,33,660,6266.7,V01,M01,604.8,5.99,71.2,441.15,44.0,sim,entregue no prazo
+PED00234,2026-10-13,C026,Ipatinga,Vale do Aço,P03,22,440,4177.8,V02,M02,431.0,5.04,53.9,334.03,29.3,sim,entregue no prazo
+PED00235,2026-10-13,C012,Uberaba,Triângulo Mineiro,P04,38,380,4176.2,V04,M04,1058.4,10.21,141.1,874.94,25.3,sim,entregue no prazo
+PED00236,2026-10-13,C050,Governador Valadares,Vale do Rio Doce,P03,33,660,6266.7,V02,M02,644.2,6.86,80.5,499.26,44.0,sim,entregue no prazo
+PED00237,2026-10-13,C059,Varginha,Sul de Minas,P04,17,170,1868.3,V01,M01,596.6,5.35,70.2,435.17,11.3,sim,entregue no prazo
+PED00238,2026-10-13,C012,Uberaba,Triângulo Mineiro,P04,10,100,1099.0,V03,M03,1058.4,9.89,117.6,729.12,8.3,sim,entregue no prazo
+PED00239,2026-10-13,C036,Montes Claros,Norte de Minas,P05,23,230,2872.7,V03,M03,932.4,9.08,103.6,642.32,19.2,sim,entregue no prazo
+PED00240,2026-10-13,C060,Belo Horizonte,Central,P02,28,280,2797.2,V02,M02,26.4,0.58,3.3,20.46,18.7,sim,entregue no prazo
+PED00241,2026-10-14,C016,Ouro Preto,Central,P04,6,60,659.4,V03,M03,199.2,2.58,22.1,137.23,5.0,sim,entregue no prazo
+PED00242,2026-10-14,C052,Conselheiro Lafaiete,Campo das Vertentes,P05,13,130,1623.7,V01,M01,220.2,2.12,25.9,160.62,8.7,sim,entregue no prazo
+PED00243,2026-10-14,C046,Teófilo Otoni,Vale do Mucuri,P04,38,380,4176.2,V04,M04,917.8,8.85,122.4,758.71,25.3,sim,entregue no prazo
+PED00244,2026-10-14,C005,Conselheiro Lafaiete,Campo das Vertentes,P02,25,250,2497.5,V01,M01,215.0,2.58,25.3,156.82,16.7,sim,entregue no prazo
+PED00245,2026-10-14,C023,Poços de Caldas,Sul de Minas,P02,40,400,3996.0,V02,M02,863.0,8.39,107.9,668.83,26.7,sim,entregue no prazo
+PED00246,2026-10-15,C059,Varginha,Sul de Minas,P01,12,180,1438.8,V02,M02,596.6,5.57,74.6,462.37,12.0,sim,entregue no prazo
+PED00247,2026-10-15,C060,Belo Horizonte,Central,P02,27,270,2697.3,V03,M03,26.4,1.52,2.9,18.19,22.5,sim,entregue no prazo
+PED00248,2026-10-15,C041,Patos de Minas,Alto Paranaíba,P05,22,220,2747.8,V02,M02,781.2,7.52,97.7,605.43,14.7,sim,entregue no prazo
+PED00249,2026-10-15,C006,Divinópolis,Oeste,P05,15,150,1873.5,V02,M02,241.6,2.44,30.2,187.24,10.0,sim,entregue no prazo
+PED00250,2026-10-15,C058,Governador Valadares,Vale do Rio Doce,P05,26,260,3247.4,V01,M01,655.2,6.73,77.1,477.91,17.3,sim,entregue no prazo
+PED00251,2026-10-15,C003,Divinópolis,Oeste,P05,21,210,2622.9,V02,M02,242.6,3.22,30.3,188.02,14.0,sim,entregue no prazo
+PED00252,2026-10-15,C041,Patos de Minas,Alto Paranaíba,P01,36,540,4316.4,V03,M03,781.2,7.54,86.8,538.16,45.0,sim,entregue no prazo
+PED00253,2026-10-15,C016,Ouro Preto,Central,P04,24,240,2637.6,V04,M04,199.2,1.95,26.6,164.67,16.0,sim,entregue no prazo
+PED00254,2026-10-16,C027,Divinópolis,Oeste,P04,34,340,3736.6,V02,M02,230.6,2.56,28.8,178.72,22.7,sim,entregue no prazo
+PED00255,2026-10-16,C056,Betim,Central,P03,27,540,5127.3,V04,M04,37.2,0.68,5.0,30.75,36.0,sim,entregue no prazo
+PED00256,2026-10-16,C036,Montes Claros,Norte de Minas,P01,25,375,2997.5,V02,M02,932.4,8.58,116.5,722.61,25.0,sim,entregue no prazo
+PED00257,2026-10-16,C016,Ouro Preto,Central,P02,11,110,1098.9,V01,M01,199.2,2.24,23.4,145.3,7.3,sim,entregue no prazo
+PED00258,2026-10-16,C040,Varginha,Sul de Minas,P04,20,200,2198.0,V02,M02,601.4,6.27,75.2,466.08,13.3,sim,entregue com atraso
+PED00259,2026-10-16,C047,Divinópolis,Oeste,P03,17,340,3228.3,V02,M02,226.4,2.73,28.3,175.46,22.7,sim,entregue no prazo
+PED00260,2026-10-16,C032,Ipatinga,Vale do Aço,P03,36,720,6836.4,V01,M01,436.4,3.95,51.3,318.32,48.0,sim,entregue no prazo
+PED00261,2026-10-17,C016,Ouro Preto,Central,P02,27,270,2697.3,V01,M01,199.2,1.93,23.4,145.3,18.0,sim,entregue no prazo
+PED00262,2026-10-17,C057,Sete Lagoas,Central,P04,23,230,2527.7,V01,M01,143.4,2.5,16.9,104.6,15.3,sim,entregue no prazo
+PED00263,2026-10-17,C057,Sete Lagoas,Central,P03,28,560,5317.2,V04,M04,143.4,1.87,19.1,118.54,37.3,sim,entregue no prazo
+PED00264,2026-10-19,C036,Montes Claros,Norte de Minas,P02,28,280,2797.2,V03,M03,932.4,8.07,103.6,642.32,23.3,sim,entregue no prazo
+PED00265,2026-10-19,C049,Ouro Preto,Central,P05,22,220,2747.8,V01,M01,205.0,2.08,24.1,149.53,14.7,sim,entregue no prazo
+PED00266,2026-10-19,C024,Varginha,Sul de Minas,P03,40,800,7596.0,V03,M03,604.8,6.22,67.2,416.64,66.7,sim,entregue no prazo
+PED00267,2026-10-19,C033,Teófilo Otoni,Vale do Mucuri,P04,37,370,4066.3,V01,M01,917.8,7.91,108.0,669.45,24.7,sim,entregue no prazo
+PED00268,2026-10-19,C022,Divinópolis,Oeste,P04,38,380,4176.2,V04,M04,233.6,2.34,31.1,193.11,25.3,sim,entregue com atraso
+PED00269,2026-10-19,C009,Barbacena,Campo das Vertentes,P03,25,500,4747.5,V02,M02,378.2,3.86,47.3,293.11,33.3,sim,entregue no prazo
+PED00270,2026-10-19,C054,Belo Horizonte,Central,P03,26,520,4937.4,V04,M04,29.6,1.37,3.9,24.47,34.7,sim,entregue no prazo
+PED00271,2026-10-19,C053,Sete Lagoas,Central,P01,28,420,3357.2,V03,M03,150.2,2.33,16.7,103.47,35.0,sim,devolvido
+PED00272,2026-10-20,C020,Juiz de Fora,Zona da Mata,P01,35,525,4196.5,V03,M03,566.2,6.18,62.9,390.05,43.8,sim,entregue no prazo
+PED00273,2026-10-20,C050,Governador Valadares,Vale do Rio Doce,P05,19,190,2373.1,V01,M01,644.2,6.33,75.8,469.89,12.7,sim,entregue no prazo
+PED00274,2026-10-20,C041,Patos de Minas,Alto Paranaíba,P05,29,290,3622.1,V02,M02,781.2,7.78,97.7,605.43,19.3,sim,entregue no prazo
+PED00275,2026-10-20,C037,Varginha,Sul de Minas,P01,17,255,2038.3,V01,M01,606.4,5.83,71.3,442.32,17.0,sim,entregue no prazo
+PED00276,2026-10-20,C027,Divinópolis,Oeste,P02,31,310,3096.9,V04,M04,230.6,3.26,30.7,190.63,20.7,sim,entregue no prazo
+PED00277,2026-10-20,C004,Betim,Central,P02,38,380,3796.2,V02,M02,41.0,1.27,5.1,31.78,25.3,sim,devolvido
+PED00278,2026-10-20,C031,Varginha,Sul de Minas,P05,29,290,3622.1,V03,M03,596.2,6.41,66.2,410.72,24.2,sim,entregue no prazo
+PED00279,2026-10-20,C035,Betim,Central,P03,39,780,7406.1,V03,M03,43.0,1.44,4.8,29.62,65.0,sim,entregue com atraso
+PED00280,2026-10-21,C042,Divinópolis,Oeste,P03,35,700,6646.5,V02,M02,241.0,3.45,30.1,186.78,46.7,sim,entregue no prazo
+PED00281,2026-10-21,C020,Juiz de Fora,Zona da Mata,P02,24,240,2397.6,V03,M03,566.2,5.83,62.9,390.05,20.0,sim,entregue no prazo
+PED00282,2026-10-21,C032,Ipatinga,Vale do Aço,P03,35,700,6646.5,V03,M03,436.4,4.57,48.5,300.63,58.3,sim,entregue com atraso
+PED00283,2026-10-21,C047,Divinópolis,Oeste,P03,23,460,4367.7,V01,M01,226.4,2.83,26.6,165.14,30.7,sim,entregue no prazo
+PED00284,2026-10-21,C058,Governador Valadares,Vale do Rio Doce,P04,27,270,2967.3,V02,M02,655.2,6.04,81.9,507.78,18.0,sim,entregue no prazo
+PED00285,2026-10-21,C046,Teófilo Otoni,Vale do Mucuri,P01,27,405,3237.3,V04,M04,917.8,8.7,122.4,758.71,27.0,sim,entregue no prazo
+PED00286,2026-10-21,C014,Poços de Caldas,Sul de Minas,P02,39,390,3896.1,V03,M03,870.6,8.67,96.7,599.75,32.5,sim,entregue no prazo
+PED00287,2026-10-21,C009,Barbacena,Campo das Vertentes,P01,20,300,2398.0,V02,M02,378.2,3.42,47.3,293.11,20.0,sim,entregue com atraso
+PED00288,2026-10-21,C015,Ouro Preto,Central,P02,8,80,799.2,V01,M01,191.4,2.33,22.5,139.61,5.3,sim,entregue no prazo
+PED00289,2026-10-22,C044,Ipatinga,Vale do Aço,P02,5,50,499.5,V02,M02,428.8,4.3,53.6,332.32,3.3,sim,entregue com atraso
+PED00290,2026-10-22,C057,Sete Lagoas,Central,P04,35,350,3846.5,V02,M02,143.4,2.38,17.9,111.14,23.3,sim,entregue no prazo
+PED00291,2026-10-22,C019,Conselheiro Lafaiete,Campo das Vertentes,P01,10,150,1199.0,V02,M02,215.4,2.69,26.9,166.94,10.0,sim,entregue no prazo
+PED00292,2026-10-22,C060,Belo Horizonte,Central,P01,16,240,1918.4,V04,M04,26.4,1.57,3.5,21.82,16.0,sim,entregue no prazo
+PED00293,2026-10-23,C054,Belo Horizonte,Central,P04,36,360,3956.4,V02,M02,29.6,1.66,3.7,22.94,24.0,sim,entregue com atraso
+PED00294,2026-10-23,C060,Belo Horizonte,Central,P03,7,140,1329.3,V01,M01,26.4,0.81,3.1,19.26,9.3,sim,entregue no prazo
+PED00295,2026-10-23,C060,Belo Horizonte,Central,P03,23,460,4367.7,V04,M04,26.4,1.71,3.5,21.82,30.7,sim,entregue no prazo
+PED00296,2026-10-23,C032,Ipatinga,Vale do Aço,P02,37,370,3696.3,V04,M04,436.4,4.19,58.2,360.76,24.7,sim,entregue no prazo
+PED00297,2026-10-24,C011,Patos de Minas,Alto Paranaíba,P04,21,210,2307.9,V02,M02,783.8,6.75,98.0,607.44,14.0,sim,entregue no prazo
+PED00298,2026-10-24,C019,Conselheiro Lafaiete,Campo das Vertentes,P05,17,170,2123.3,V02,M02,215.4,2.79,26.9,166.94,11.3,sim,entregue no prazo
+PED00299,2026-10-24,C026,Ipatinga,Vale do Aço,P04,37,370,4066.3,V03,M03,431.0,3.9,47.9,296.91,30.8,sim,entregue no prazo
+PED00300,2026-10-26,C009,Barbacena,Campo das Vertentes,P04,25,250,2747.5,V02,M02,378.2,3.36,47.3,293.11,16.7,sim,entregue no prazo
+PED00301,2026-10-26,C029,Belo Horizonte,Central,P03,26,520,4937.4,V03,M03,38.4,1.28,4.3,26.45,43.3,sim,entregue no prazo
+PED00302,2026-10-26,C017,Varginha,Sul de Minas,P03,20,400,3798.0,V01,M01,596.0,6.03,70.1,434.73,26.7,sim,entregue no prazo
+PED00303,2026-10-26,C011,Patos de Minas,Alto Paranaíba,P04,37,370,4066.3,V03,M03,783.8,7.63,87.1,539.95,30.8,sim,entregue no prazo
+PED00304,2026-10-26,C019,Conselheiro Lafaiete,Campo das Vertentes,P03,19,380,3608.1,V02,M02,215.4,3.24,26.9,166.94,25.3,sim,entregue no prazo
+PED00305,2026-10-27,C048,Betim,Central,P05,28,280,3497.2,V04,M04,50.8,1.54,6.8,41.99,18.7,sim,entregue com atraso
+PED00306,2026-10-27,C049,Ouro Preto,Central,P05,18,180,2248.2,V02,M02,205.0,2.79,25.6,158.88,12.0,sim,entregue no prazo
+PED00307,2026-10-27,C051,Patos de Minas,Alto Paranaíba,P01,38,570,4556.2,V04,M04,771.8,7.32,102.9,638.02,38.0,sim,entregue no prazo
+PED00308,2026-10-27,C059,Varginha,Sul de Minas,P05,12,120,1498.8,V01,M01,596.6,6.25,70.2,435.17,8.0,sim,entregue com atraso
+PED00309,2026-10-27,C013,Ipatinga,Vale do Aço,P05,39,390,4871.1,V02,M02,434.4,4.03,54.3,336.66,26.0,sim,entregue com atraso
+PED00310,2026-10-27,C029,Belo Horizonte,Central,P01,18,270,2158.2,V04,M04,38.4,0.64,5.1,31.74,18.0,sim,entregue no prazo
+PED00311,2026-10-27,C052,Conselheiro Lafaiete,Campo das Vertentes,P01,34,510,4076.6,V02,M02,220.2,2.7,27.5,170.66,34.0,sim,entregue no prazo
+PED00312,2026-10-28,C036,Montes Claros,Norte de Minas,P04,24,240,2637.6,V01,M01,932.4,8.48,109.7,680.1,16.0,sim,entregue no prazo
+PED00313,2026-10-28,C048,Betim,Central,P02,9,90,899.1,V01,M01,50.8,1.17,6.0,37.05,6.0,sim,entregue no prazo
+PED00314,2026-10-28,C035,Betim,Central,P01,9,135,1079.1,V04,M04,43.0,0.6,5.7,35.55,9.0,sim,entregue no prazo
+PED00315,2026-10-28,C050,Governador Valadares,Vale do Rio Doce,P02,31,310,3096.9,V03,M03,644.2,6.86,71.6,443.78,25.8,sim,entregue no prazo
+PED00316,2026-10-29,C025,Ipatinga,Vale do Aço,P01,39,585,4676.1,V02,M02,430.4,4.64,53.8,333.56,39.0,sim,entregue no prazo
+PED00317,2026-10-29,C012,Uberaba,Triângulo Mineiro,P05,30,300,3747.0,V02,M02,1058.4,9.97,132.3,820.26,20.0,sim,entregue no prazo
+PED00318,2026-10-29,C001,Varginha,Sul de Minas,P01,24,360,2877.6,V04,M04,607.4,6.14,81.0,502.12,24.0,sim,entregue no prazo
+PED00319,2026-10-29,C035,Betim,Central,P04,19,190,2088.1,V02,M02,43.0,1.16,5.4,33.33,12.7,sim,entregue no prazo
+PED00320,2026-10-29,C013,Ipatinga,Vale do Aço,P01,7,105,839.3,V04,M04,434.4,4.62,57.9,359.1,7.0,sim,entregue com atraso
+PED00321,2026-10-29,C057,Sete Lagoas,Central,P01,20,300,2398.0,V02,M02,143.4,1.48,17.9,111.14,20.0,sim,entregue no prazo
+PED00322,2026-10-29,C029,Belo Horizonte,Central,P05,8,80,999.2,V02,M02,38.4,1.48,4.8,29.76,5.3,sim,entregue no prazo
+PED00323,2026-10-30,C035,Betim,Central,P02,8,80,799.2,V02,M02,43.0,1.21,5.4,33.33,5.3,sim,entregue no prazo
+PED00324,2026-10-30,C053,Sete Lagoas,Central,P05,25,250,3122.5,V03,M03,150.2,1.76,16.7,103.47,20.8,sim,entregue com atraso
+PED00325,2026-10-30,C043,Uberaba,Triângulo Mineiro,P05,19,190,2373.1,V04,M04,1063.4,9.45,141.8,879.08,12.7,sim,entregue no prazo
+PED00326,2026-10-30,C038,Uberlândia,Triângulo Mineiro,P02,32,320,3196.8,V04,M04,1196.0,10.23,159.5,988.69,21.3,sim,entregue no prazo
+PED00327,2026-10-30,C042,Divinópolis,Oeste,P04,38,380,4176.2,V03,M03,241.0,3.11,26.8,166.02,31.7,sim,entregue no prazo
+PED00328,2026-10-31,C025,Ipatinga,Vale do Aço,P02,39,390,3896.1,V04,M04,430.4,4.1,57.4,355.8,26.0,sim,entregue no prazo
+PED00329,2026-10-31,C055,Formiga,Oeste,P02,34,340,3396.6,V01,M01,393.8,4.21,46.3,287.24,22.7,sim,entregue com atraso
+PED00330,2026-10-31,C036,Montes Claros,Norte de Minas,P05,13,130,1623.7,V04,M04,932.4,8.29,124.3,770.78,8.7,sim,entregue no prazo
+PED00331,2026-11-02,C006,Divinópolis,Oeste,P04,28,280,3077.2,V01,M01,241.6,2.91,28.4,176.23,18.7,sim,entregue no prazo
+PED00332,2026-11-02,C004,Betim,Central,P03,29,580,5507.1,V01,M01,41.0,1.68,4.8,29.91,38.7,sim,entregue no prazo
+PED00333,2026-11-02,C049,Ouro Preto,Central,P05,40,400,4996.0,V02,M02,205.0,2.53,25.6,158.88,26.7,sim,entregue com atraso
+PED00334,2026-11-02,C022,Divinópolis,Oeste,P03,5,100,949.5,V02,M02,233.6,3.36,29.2,181.04,6.7,sim,entregue com atraso
+PED00335,2026-11-02,C008,Belo Horizonte,Central,P04,20,200,2198.0,V02,M02,23.8,0.91,3.0,18.45,13.3,sim,entregue no prazo
+PED00336,2026-11-02,C021,Varginha,Sul de Minas,P03,29,580,5507.1,V04,M04,595.6,5.86,79.4,492.36,38.7,sim,entregue no prazo
+PED00337,2026-11-02,C017,Varginha,Sul de Minas,P03,37,740,7026.3,V04,M04,596.0,5.77,79.5,492.69,49.3,sim,entregue no prazo
+PED00338,2026-11-02,C047,Divinópolis,Oeste,P04,25,250,2747.5,V02,M02,226.4,2.57,28.3,175.46,16.7,sim,entregue no prazo
+PED00339,2026-11-02,C037,Varginha,Sul de Minas,P02,14,140,1398.6,V01,M01,606.4,5.59,71.3,442.32,9.3,sim,entregue com atraso
+PED00340,2026-11-03,C047,Divinópolis,Oeste,P04,23,230,2527.7,V02,M02,226.4,2.34,28.3,175.46,15.3,sim,entregue no prazo
+PED00341,2026-11-03,C037,Varginha,Sul de Minas,P02,36,360,3596.4,V03,M03,606.4,5.59,67.4,417.74,30.0,sim,entregue no prazo
+PED00342,2026-11-03,C047,Divinópolis,Oeste,P04,34,340,3736.6,V02,M02,226.4,3.04,28.3,175.46,22.7,sim,entregue no prazo
+PED00343,2026-11-03,C009,Barbacena,Campo das Vertentes,P05,36,360,4496.4,V02,M02,378.2,4.54,47.3,293.11,24.0,sim,entregue no prazo
+PED00344,2026-11-03,C042,Divinópolis,Oeste,P01,38,570,4556.2,V01,M01,241.0,3.3,28.4,175.79,38.0,sim,entregue no prazo
+PED00345,2026-11-03,C053,Sete Lagoas,Central,P01,5,75,599.5,V04,M04,150.2,1.63,20.0,124.17,5.0,sim,entregue no prazo
+PED00346,2026-11-03,C005,Conselheiro Lafaiete,Campo das Vertentes,P02,5,50,499.5,V02,M02,215.0,2.65,26.9,166.62,3.3,sim,entregue no prazo
+PED00347,2026-11-03,C040,Varginha,Sul de Minas,P05,35,350,4371.5,V04,M04,601.4,5.23,80.2,497.16,23.3,sim,entregue no prazo
+PED00348,2026-11-04,C001,Varginha,Sul de Minas,P01,38,570,4556.2,V03,M03,607.4,5.96,67.5,418.43,47.5,sim,entregue no prazo
+PED00349,2026-11-04,C033,Teófilo Otoni,Vale do Mucuri,P04,16,160,1758.4,V01,M01,917.8,9.04,108.0,669.45,10.7,sim,entregue no prazo
+PED00350,2026-11-04,C016,Ouro Preto,Central,P02,38,380,3796.2,V03,M03,199.2,2.92,22.1,137.23,31.7,sim,entregue no prazo
+PED00351,2026-11-04,C026,Ipatinga,Vale do Aço,P01,28,420,3357.2,V04,M04,431.0,4.39,57.5,356.29,28.0,sim,entregue no prazo
+PED00352,2026-11-04,C045,Betim,Central,P02,24,240,2397.6,V01,M01,49.8,1.46,5.9,36.32,16.0,sim,entregue com atraso
+PED00353,2026-11-04,C049,Ouro Preto,Central,P01,10,150,1199.0,V04,M04,205.0,2.4,27.3,169.47,10.0,sim,entregue no prazo
+PED00354,2026-11-04,C004,Betim,Central,P01,15,225,1798.5,V01,M01,41.0,1.19,4.8,29.91,15.0,sim,entregue no prazo
+PED00355,2026-11-05,C037,Varginha,Sul de Minas,P01,38,570,4556.2,V01,M01,606.4,5.55,71.3,442.32,38.0,sim,entregue com atraso
+PED00356,2026-11-05,C045,Betim,Central,P05,35,350,4371.5,V03,M03,49.8,0.68,5.5,34.31,29.2,sim,entregue no prazo
+PED00357,2026-11-05,C060,Belo Horizonte,Central,P03,39,780,7406.1,V01,M01,26.4,0.65,3.1,19.26,52.0,sim,entregue com atraso
+PED00358,2026-11-05,C002,Uberlândia,Triângulo Mineiro,P02,14,140,1398.6,V04,M04,1184.2,11.28,157.9,978.94,9.3,sim,entregue no prazo
+PED00359,2026-11-05,C037,Varginha,Sul de Minas,P02,29,290,2897.1,V03,M03,606.4,5.75,67.4,417.74,24.2,sim,entregue no prazo
+PED00360,2026-11-05,C051,Patos de Minas,Alto Paranaíba,P01,37,555,4436.3,V03,M03,771.8,6.7,85.8,531.68,46.2,sim,entregue no prazo
+PED00361,2026-11-06,C022,Divinópolis,Oeste,P05,30,300,3747.0,V03,M03,233.6,2.19,26.0,160.92,25.0,sim,entregue no prazo
+PED00362,2026-11-06,C029,Belo Horizonte,Central,P04,19,190,2088.1,V03,M03,38.4,1.24,4.3,26.45,15.8,sim,entregue no prazo
+PED00363,2026-11-06,C012,Uberaba,Triângulo Mineiro,P05,29,290,3622.1,V01,M01,1058.4,10.02,124.5,772.01,19.3,sim,entregue no prazo
+PED00364,2026-11-06,C016,Ouro Preto,Central,P01,10,150,1199.0,V03,M03,199.2,2.06,22.1,137.23,12.5,sim,entregue no prazo
+PED00365,2026-11-07,C010,Betim,Central,P04,25,250,2747.5,V03,M03,42.6,0.69,4.7,29.35,20.8,sim,entregue no prazo
+PED00366,2026-11-07,C020,Juiz de Fora,Zona da Mata,P04,28,280,3077.2,V03,M03,566.2,5.05,62.9,390.05,23.3,sim,entregue no prazo
+PED00367,2026-11-07,C028,Ouro Preto,Central,P04,40,400,4396.0,V04,M04,210.6,2.09,28.1,174.1,26.7,sim,entregue no prazo
+PED00368,2026-11-07,C036,Montes Claros,Norte de Minas,P01,25,375,2997.5,V04,M04,932.4,7.99,124.3,770.78,25.0,sim,entregue no prazo
+PED00369,2026-11-09,C047,Divinópolis,Oeste,P05,20,200,2498.0,V02,M02,226.4,2.98,28.3,175.46,13.3,sim,entregue no prazo
+PED00370,2026-11-09,C018,Sete Lagoas,Central,P03,22,440,4177.8,V04,M04,142.0,1.57,18.9,117.39,29.3,sim,entregue no prazo
+PED00371,2026-11-09,C018,Sete Lagoas,Central,P04,24,240,2637.6,V04,M04,142.0,2.4,18.9,117.39,16.0,sim,entregue no prazo
+PED00372,2026-11-09,C016,Ouro Preto,Central,P04,17,170,1868.3,V04,M04,199.2,2.0,26.6,164.67,11.3,sim,entregue no prazo
+PED00373,2026-11-10,C022,Divinópolis,Oeste,P05,29,290,3622.1,V03,M03,233.6,2.72,26.0,160.92,24.2,sim,entregue no prazo
+PED00374,2026-11-10,C053,Sete Lagoas,Central,P05,13,130,1623.7,V03,M03,150.2,1.87,16.7,103.47,10.8,sim,entregue com atraso
+PED00375,2026-11-10,C013,Ipatinga,Vale do Aço,P04,25,250,2747.5,V02,M02,434.4,5.07,54.3,336.66,16.7,sim,entregue com atraso
+PED00376,2026-11-10,C019,Conselheiro Lafaiete,Campo das Vertentes,P04,20,200,2198.0,V03,M03,215.4,2.48,23.9,148.39,16.7,sim,entregue no prazo
+PED00377,2026-11-10,C026,Ipatinga,Vale do Aço,P03,12,240,2278.8,V02,M02,431.0,4.56,53.9,334.03,16.0,sim,entregue no prazo
+PED00378,2026-11-10,C044,Ipatinga,Vale do Aço,P05,6,60,749.4,V04,M04,428.8,5.0,57.2,354.47,4.0,sim,entregue no prazo
+PED00379,2026-11-10,C052,Conselheiro Lafaiete,Campo das Vertentes,P03,9,180,1709.1,V04,M04,220.2,2.91,29.4,182.03,12.0,sim,entregue no prazo
+PED00380,2026-11-11,C016,Ouro Preto,Central,P03,14,280,2658.6,V04,M04,199.2,2.89,26.6,164.67,18.7,sim,entregue no prazo
+PED00381,2026-11-11,C039,Divinópolis,Oeste,P04,30,300,3297.0,V04,M04,237.0,2.88,31.6,195.92,20.0,sim,entregue no prazo
+PED00382,2026-11-11,C024,Varginha,Sul de Minas,P05,10,100,1249.0,V01,M01,604.8,6.24,71.2,441.15,6.7,sim,entregue no prazo
+PED00383,2026-11-11,C023,Poços de Caldas,Sul de Minas,P02,7,70,699.3,V04,M04,863.0,8.65,115.1,713.41,4.7,sim,entregue no prazo
+PED00384,2026-11-11,C051,Patos de Minas,Alto Paranaíba,P04,11,110,1208.9,V01,M01,771.8,6.76,90.8,562.96,7.3,sim,entregue no prazo
+PED00385,2026-11-11,C048,Betim,Central,P05,40,400,4996.0,V02,M02,50.8,1.2,6.3,39.37,26.7,sim,entregue no prazo
+PED00386,2026-11-12,C038,Uberlândia,Triângulo Mineiro,P05,14,140,1748.6,V03,M03,1196.0,11.46,132.9,823.91,11.7,sim,entregue no prazo
+PED00387,2026-11-12,C019,Conselheiro Lafaiete,Campo das Vertentes,P04,10,100,1099.0,V01,M01,215.4,3.08,25.3,157.12,6.7,sim,entregue no prazo
+PED00388,2026-11-12,C023,Poços de Caldas,Sul de Minas,P03,26,520,4937.4,V04,M04,863.0,8.41,115.1,713.41,34.7,sim,entregue no prazo
+PED00389,2026-11-12,C023,Poços de Caldas,Sul de Minas,P04,11,110,1208.9,V04,M04,863.0,8.33,115.1,713.41,7.3,sim,entregue no prazo
+PED00390,2026-11-12,C005,Conselheiro Lafaiete,Campo das Vertentes,P03,7,140,1329.3,V01,M01,215.0,2.02,25.3,156.82,9.3,sim,entregue no prazo
+PED00391,2026-11-12,C007,Belo Horizonte,Central,P02,20,200,1998.0,V02,M02,35.8,1.22,4.5,27.74,13.3,sim,entregue no prazo
+PED00392,2026-11-12,C028,Ouro Preto,Central,P04,19,190,2088.1,V04,M04,210.6,2.77,28.1,174.1,12.7,sim,entregue no prazo
+PED00393,2026-11-12,C043,Uberaba,Triângulo Mineiro,P04,30,300,3297.0,V01,M01,1063.4,10.02,125.1,775.66,20.0,sim,entregue com atraso
+PED00394,2026-11-12,C029,Belo Horizonte,Central,P05,32,320,3996.8,V04,M04,38.4,0.53,5.1,31.74,21.3,sim,entregue no prazo
+PED00395,2026-11-13,C049,Ouro Preto,Central,P01,11,165,1318.9,V02,M02,205.0,2.38,25.6,158.88,11.0,sim,entregue no prazo
+PED00396,2026-11-13,C008,Belo Horizonte,Central,P03,36,720,6836.4,V03,M03,23.8,1.17,2.6,16.4,60.0,sim,entregue no prazo
+PED00397,2026-11-13,C038,Uberlândia,Triângulo Mineiro,P01,27,405,3237.3,V03,M03,1196.0,11.27,132.9,823.91,33.8,sim,entregue no prazo
+PED00398,2026-11-13,C053,Sete Lagoas,Central,P03,10,200,1899.0,V02,M02,150.2,1.86,18.8,116.41,13.3,sim,entregue no prazo
+PED00399,2026-11-13,C008,Belo Horizonte,Central,P02,28,280,2797.2,V02,M02,23.8,1.06,3.0,18.45,18.7,sim,entregue no prazo
+PED00400,2026-11-13,C009,Barbacena,Campo das Vertentes,P05,29,290,3622.1,V04,M04,378.2,3.59,50.4,312.65,19.3,sim,entregue no prazo
+PED00401,2026-11-14,C059,Varginha,Sul de Minas,P02,40,400,3996.0,V02,M02,596.6,5.81,74.6,462.37,26.7,sim,entregue no prazo
+PED00402,2026-11-14,C021,Varginha,Sul de Minas,P04,8,80,879.2,V03,M03,595.6,6.4,66.2,410.3,6.7,sim,entregue no prazo
+PED00403,2026-11-14,C013,Ipatinga,Vale do Aço,P04,40,400,4396.0,V04,M04,434.4,4.35,57.9,359.1,26.7,sim,entregue no prazo
+PED00404,2026-11-14,C046,Teófilo Otoni,Vale do Mucuri,P04,36,360,3956.4,V02,M02,917.8,7.96,114.7,711.29,24.0,sim,entregue no prazo
+PED00405,2026-11-16,C019,Conselheiro Lafaiete,Campo das Vertentes,P01,22,330,2637.8,V02,M02,215.4,2.69,26.9,166.94,22.0,sim,entregue no prazo
+PED00406,2026-11-16,C030,Juiz de Fora,Zona da Mata,P05,36,360,4496.4,V01,M01,570.4,5.7,67.1,416.06,24.0,sim,entregue no prazo
+PED00407,2026-11-16,C035,Betim,Central,P03,39,780,7406.1,V01,M01,43.0,1.55,5.1,31.36,52.0,sim,entregue no prazo
+PED00408,2026-11-16,C014,Poços de Caldas,Sul de Minas,P04,11,110,1208.9,V02,M02,870.6,7.84,108.8,674.72,7.3,sim,devolvido
+PED00409,2026-11-16,C029,Belo Horizonte,Central,P03,27,540,5127.3,V01,M01,38.4,1.09,4.5,28.01,36.0,sim,devolvido
+PED00410,2026-11-17,C014,Poços de Caldas,Sul de Minas,P05,27,270,3372.3,V04,M04,870.6,7.67,116.1,719.7,18.0,sim,entregue no prazo
+PED00411,2026-11-17,C014,Poços de Caldas,Sul de Minas,P02,8,80,799.2,V03,M03,870.6,8.15,96.7,599.75,6.7,sim,entregue no prazo
+PED00412,2026-11-17,C011,Patos de Minas,Alto Paranaíba,P03,23,460,4367.7,V03,M03,783.8,7.48,87.1,539.95,38.3,sim,entregue com atraso
+PED00413,2026-11-17,C033,Teófilo Otoni,Vale do Mucuri,P01,13,195,1558.7,V04,M04,917.8,9.04,122.4,758.71,13.0,sim,devolvido
+PED00414,2026-11-17,C056,Betim,Central,P02,13,130,1298.7,V02,M02,37.2,0.7,4.7,28.83,8.7,sim,entregue no prazo
+PED00415,2026-11-18,C049,Ouro Preto,Central,P04,36,360,3956.4,V02,M02,205.0,2.66,25.6,158.88,24.0,sim,entregue no prazo
+PED00416,2026-11-18,C027,Divinópolis,Oeste,P04,33,330,3626.7,V01,M01,230.6,2.95,27.1,168.2,22.0,sim,entregue com atraso
+PED00417,2026-11-18,C006,Divinópolis,Oeste,P04,37,370,4066.3,V03,M03,241.6,3.12,26.8,166.44,30.8,sim,entregue com atraso
+PED00418,2026-11-18,C030,Juiz de Fora,Zona da Mata,P04,25,250,2747.5,V01,M01,570.4,6.08,67.1,416.06,16.7,sim,entregue no prazo
+PED00419,2026-11-18,C006,Divinópolis,Oeste,P04,27,270,2967.3,V01,M01,241.6,3.25,28.4,176.23,18.0,sim,entregue no prazo
+PED00420,2026-11-19,C053,Sete Lagoas,Central,P02,36,360,3596.4,V03,M03,150.2,1.87,16.7,103.47,30.0,sim,entregue no prazo
+PED00421,2026-11-19,C036,Montes Claros,Norte de Minas,P05,13,130,1623.7,V04,M04,932.4,8.99,124.3,770.78,8.7,sim,entregue com atraso
+PED00422,2026-11-19,C049,Ouro Preto,Central,P01,7,105,839.3,V01,M01,205.0,2.72,24.1,149.53,7.0,sim,entregue no prazo
+PED00423,2026-11-19,C002,Uberlândia,Triângulo Mineiro,P01,15,225,1798.5,V04,M04,1184.2,10.66,157.9,978.94,15.0,sim,devolvido
+PED00424,2026-11-19,C028,Ouro Preto,Central,P02,13,130,1298.7,V03,M03,210.6,2.16,23.4,145.08,10.8,sim,entregue com atraso
+PED00425,2026-11-19,C018,Sete Lagoas,Central,P01,28,420,3357.2,V03,M03,142.0,1.49,15.8,97.82,35.0,sim,entregue no prazo
+PED00426,2026-11-19,C042,Divinópolis,Oeste,P02,8,80,799.2,V04,M04,241.0,3.02,32.1,199.23,5.3,sim,entregue no prazo
+PED00427,2026-11-20,C028,Ouro Preto,Central,P01,11,165,1318.9,V01,M01,210.6,2.23,24.8,153.61,11.0,sim,entregue no prazo
+PED00428,2026-11-20,C038,Uberlândia,Triângulo Mineiro,P02,38,380,3796.2,V04,M04,1196.0,10.18,159.5,988.69,25.3,sim,entregue no prazo
+PED00429,2026-11-20,C053,Sete Lagoas,Central,P01,32,480,3836.8,V02,M02,150.2,2.07,18.8,116.41,32.0,sim,entregue no prazo
+PED00430,2026-11-20,C006,Divinópolis,Oeste,P01,11,165,1318.9,V03,M03,241.6,2.69,26.8,166.44,13.8,sim,entregue no prazo
+PED00431,2026-11-20,C025,Ipatinga,Vale do Aço,P02,14,140,1398.6,V01,M01,430.4,4.48,50.6,313.94,9.3,sim,entregue no prazo
+PED00432,2026-11-21,C011,Patos de Minas,Alto Paranaíba,P04,27,270,2967.3,V02,M02,783.8,7.55,98.0,607.44,18.0,sim,entregue no prazo
+PED00433,2026-11-21,C027,Divinópolis,Oeste,P05,33,330,4121.7,V02,M02,230.6,2.23,28.8,178.72,22.0,sim,entregue no prazo
+PED00434,2026-11-21,C049,Ouro Preto,Central,P01,29,435,3477.1,V03,M03,205.0,3.16,22.8,141.22,36.2,sim,entregue no prazo
+PED00435,2026-11-21,C009,Barbacena,Campo das Vertentes,P02,22,220,2197.8,V01,M01,378.2,3.67,44.5,275.86,14.7,sim,entregue no prazo
+PED00436,2026-11-23,C039,Divinópolis,Oeste,P03,6,120,1139.4,V03,M03,237.0,2.44,26.3,163.27,10.0,sim,entregue no prazo
+PED00437,2026-11-23,C013,Ipatinga,Vale do Aço,P04,23,230,2527.7,V01,M01,434.4,4.84,51.1,316.86,15.3,sim,entregue no prazo
+PED00438,2026-11-23,C016,Ouro Preto,Central,P04,29,290,3187.1,V01,M01,199.2,2.17,23.4,145.3,19.3,sim,entregue no prazo
+PED00439,2026-11-23,C005,Conselheiro Lafaiete,Campo das Vertentes,P05,5,50,624.5,V03,M03,215.0,3.21,23.9,148.11,4.2,sim,entregue no prazo
+PED00440,2026-11-23,C056,Betim,Central,P05,31,310,3871.9,V03,M03,37.2,1.22,4.1,25.63,25.8,sim,entregue no prazo
+PED00441,2026-11-23,C031,Varginha,Sul de Minas,P01,6,90,719.4,V01,M01,596.2,5.19,70.1,434.88,6.0,sim,entregue no prazo
+PED00442,2026-11-23,C060,Belo Horizonte,Central,P01,30,450,3597.0,V03,M03,26.4,1.24,2.9,18.19,37.5,sim,entregue no prazo
+PED00443,2026-11-23,C027,Divinópolis,Oeste,P04,30,300,3297.0,V01,M01,230.6,2.95,27.1,168.2,20.0,sim,entregue no prazo
+PED00444,2026-11-23,C010,Betim,Central,P03,10,200,1899.0,V03,M03,42.6,0.66,4.7,29.35,16.7,sim,entregue com atraso
+PED00445,2026-11-24,C035,Betim,Central,P03,30,600,5697.0,V01,M01,43.0,0.96,5.1,31.36,40.0,sim,entregue no prazo
+PED00446,2026-11-24,C055,Formiga,Oeste,P02,8,80,799.2,V02,M02,393.8,3.59,49.2,305.19,5.3,sim,entregue no prazo
+PED00447,2026-11-24,C030,Juiz de Fora,Zona da Mata,P05,8,80,999.2,V03,M03,570.4,5.82,63.4,392.94,6.7,sim,entregue no prazo
+PED00448,2026-11-24,C012,Uberaba,Triângulo Mineiro,P01,5,75,599.5,V02,M02,1058.4,9.93,132.3,820.26,5.0,sim,entregue no prazo
+PED00449,2026-11-24,C023,Poços de Caldas,Sul de Minas,P05,38,380,4746.2,V03,M03,863.0,7.61,95.9,594.51,31.7,sim,entregue no prazo
+PED00450,2026-11-25,C047,Divinópolis,Oeste,P01,6,90,719.4,V03,M03,226.4,3.14,25.2,155.96,7.5,sim,entregue no prazo
+PED00451,2026-11-25,C005,Conselheiro Lafaiete,Campo das Vertentes,P03,9,180,1709.1,V04,M04,215.0,2.58,28.7,177.73,12.0,sim,entregue no prazo
+PED00452,2026-11-25,C032,Ipatinga,Vale do Aço,P05,15,150,1873.5,V03,M03,436.4,4.04,48.5,300.63,12.5,sim,entregue no prazo
+PED00453,2026-11-25,C058,Governador Valadares,Vale do Rio Doce,P05,12,120,1498.8,V02,M02,655.2,6.62,81.9,507.78,8.0,sim,entregue no prazo
+PED00454,2026-11-25,C055,Formiga,Oeste,P01,20,300,2398.0,V01,M01,393.8,4.09,46.3,287.24,20.0,sim,entregue no prazo
+PED00455,2026-11-25,C010,Betim,Central,P02,7,70,699.3,V04,M04,42.6,0.85,5.7,35.22,4.7,sim,entregue no prazo
+PED00456,2026-11-26,C021,Varginha,Sul de Minas,P03,9,180,1709.1,V03,M03,595.6,5.32,66.2,410.3,15.0,sim,entregue no prazo
+PED00457,2026-11-26,C004,Betim,Central,P02,19,190,1898.1,V01,M01,41.0,1.78,4.8,29.91,12.7,sim,entregue no prazo
+PED00458,2026-11-26,C030,Juiz de Fora,Zona da Mata,P03,24,480,4557.6,V03,M03,570.4,5.07,63.4,392.94,40.0,sim,entregue no prazo
+PED00459,2026-11-26,C024,Varginha,Sul de Minas,P02,23,230,2297.7,V03,M03,604.8,6.2,67.2,416.64,19.2,sim,entregue no prazo
+PED00460,2026-11-26,C024,Varginha,Sul de Minas,P05,36,360,4496.4,V02,M02,604.8,6.19,75.6,468.72,24.0,sim,entregue no prazo
+PED00461,2026-11-26,C051,Patos de Minas,Alto Paranaíba,P02,14,140,1398.6,V01,M01,771.8,7.84,90.8,562.96,9.3,sim,entregue no prazo
+PED00462,2026-11-26,C035,Betim,Central,P03,5,100,949.5,V03,M03,43.0,0.56,4.8,29.62,8.3,sim,entregue no prazo
+PED00463,2026-11-26,C055,Formiga,Oeste,P03,11,220,2088.9,V02,M02,393.8,4.17,49.2,305.19,14.7,sim,entregue no prazo
+PED00464,2026-11-26,C032,Ipatinga,Vale do Aço,P01,14,210,1678.6,V03,M03,436.4,3.96,48.5,300.63,17.5,sim,entregue com atraso
+PED00465,2026-11-27,C027,Divinópolis,Oeste,P03,34,680,6456.6,V01,M01,230.6,2.88,27.1,168.2,45.3,sim,entregue no prazo
+PED00466,2026-11-27,C041,Patos de Minas,Alto Paranaíba,P04,9,90,989.1,V01,M01,781.2,7.28,91.9,569.82,6.0,sim,entregue com atraso
+PED00467,2026-11-27,C016,Ouro Preto,Central,P03,21,420,3987.9,V03,M03,199.2,3.06,22.1,137.23,35.0,sim,entregue no prazo
+PED00468,2026-11-27,C054,Belo Horizonte,Central,P03,25,500,4747.5,V04,M04,29.6,0.8,3.9,24.47,33.3,sim,entregue no prazo
+PED00469,2026-11-27,C013,Ipatinga,Vale do Aço,P02,11,110,1098.9,V02,M02,434.4,3.96,54.3,336.66,7.3,sim,entregue no prazo
+PED00470,2026-11-27,C021,Varginha,Sul de Minas,P04,12,120,1318.8,V03,M03,595.6,6.42,66.2,410.3,10.0,sim,entregue no prazo
+PED00471,2026-11-27,C020,Juiz de Fora,Zona da Mata,P04,21,210,2307.9,V01,M01,566.2,5.04,66.6,412.99,14.0,sim,entregue no prazo
+PED00472,2026-11-27,C020,Juiz de Fora,Zona da Mata,P05,7,70,874.3,V02,M02,566.2,6.01,70.8,438.81,4.7,sim,entregue no prazo
+PED00473,2026-11-28,C046,Teófilo Otoni,Vale do Mucuri,P02,27,270,2697.3,V04,M04,917.8,8.52,122.4,758.71,18.0,sim,entregue no prazo
+PED00474,2026-11-28,C017,Varginha,Sul de Minas,P02,6,60,599.4,V04,M04,596.0,6.28,79.5,492.69,4.0,sim,entregue no prazo

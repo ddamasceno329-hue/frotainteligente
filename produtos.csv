@@ -1,0 +1,6 @@
+produto_id,nome,animal,peso_saco_kg,preco_saco
+P01,Ração Cão Adulto,cão,15,119.9
+P02,Ração Cão Filhote,cão,10,99.9
+P03,Ração Cão Premium,cão,20,189.9
+P04,Ração Gato Adulto,gato,10,109.9
+P05,Ração Gato Castrado,gato,10,124.9

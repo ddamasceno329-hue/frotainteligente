@@ -1,0 +1,5 @@
+veiculo_id,nome,placa,capacidade_kg,consumo_km_l,ano
+V01,Azul,ABC1D23,1500,8.5,2021
+V02,Amarelo,DEF4G56,1500,8.0,2019
+V03,Vermelho,HIJ7K89,1200,9.0,2023
+V04,Verde,LMN0P12,1500,7.5,2018

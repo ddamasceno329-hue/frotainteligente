@@ -1,0 +1,61 @@
+cliente_id,nome,cidade,regiao,lat,lon,distancia_base_km
+C001,Agropecuária Bicho Feliz,Varginha,Sul de Minas,-21.5785,-45.4435,303.7
+C002,Pet Shop Cão Amigo,Uberlândia,Triângulo Mineiro,-18.9094,-48.25647,592.1
+C003,Pet Shop Toca do Gato,Divinópolis,Oeste,-20.16821,-44.90688,121.3
+C004,Agropecuária Rabo Abanando,Betim,Central,-19.96101,-44.1973,20.5
+C005,Agropecuária Vila Pet,Conselheiro Lafaiete,Campo das Vertentes,-20.64143,-43.81961,107.5
+C006,Clínica Veterinária Patinhas,Divinópolis,Oeste,-20.15333,-44.90708,120.8
+C007,Clínica Veterinária Bichos & Cia,Belo Horizonte,Central,-19.9442,-43.91915,17.9
+C008,Casa de Ração Patinhas,Belo Horizonte,Central,-19.92243,-43.96251,11.9
+C009,Clínica Veterinária Cão Amigo,Barbacena,Campo das Vertentes,-21.21024,-43.76289,189.1
+C010,Clínica Veterinária Patinhas,Betim,Central,-19.99583,-44.19032,21.3
+C011,Casa de Ração Bom Pasto,Patos de Minas,Alto Paranaíba,-18.55801,-46.52719,391.9
+C012,Clínica Veterinária Vila Pet,Uberaba,Triângulo Mineiro,-19.77024,-47.93868,529.2
+C013,Agropecuária Toca do Gato,Ipatinga,Vale do Aço,-19.46112,-42.53345,217.2
+C014,Agropecuária Bom Pasto,Poços de Caldas,Sul de Minas,-21.8102,-46.56723,435.3
+C015,Pet Shop Bichos & Cia,Ouro Preto,Central,-20.3739,-43.52664,95.7
+C016,Clínica Veterinária Quatro Patas,Ouro Preto,Central,-20.40394,-43.51734,99.6
+C017,Casa de Ração Bicho Feliz,Varginha,Sul de Minas,-21.55626,-45.40513,298.0
+C018,Clínica Veterinária Vila Pet,Sete Lagoas,Central,-19.4752,-44.24632,71.0
+C019,Agropecuária Bicho Feliz,Conselheiro Lafaiete,Campo das Vertentes,-20.63613,-43.79604,107.7
+C020,Pet Shop Bicho Feliz,Juiz de Fora,Zona da Mata,-21.78455,-43.37717,283.1
+C021,Pet Shop Pet Vida,Varginha,Sul de Minas,-21.53248,-45.43467,297.8
+C022,Pet Shop Bom Pasto,Divinópolis,Oeste,-20.11023,-44.88825,116.8
+C023,Clínica Veterinária Bichos & Cia,Poços de Caldas,Sul de Minas,-21.7791,-46.55778,431.5
+C024,Casa de Ração Amigo Fiel,Varginha,Sul de Minas,-21.57331,-45.43391,302.4
+C025,Agropecuária Toca do Gato,Ipatinga,Vale do Aço,-19.44745,-42.5542,215.2
+C026,Agropecuária Bicho Feliz,Ipatinga,Vale do Aço,-19.44777,-42.55209,215.5
+C027,Pet Shop Cão Amigo,Divinópolis,Oeste,-20.16031,-44.86279,115.3
+C028,Clínica Veterinária Quatro Patas,Ouro Preto,Central,-20.41883,-43.47425,105.3
+C029,Pet Shop Vila Pet,Belo Horizonte,Central,-19.89732,-43.91318,19.2
+C030,Agropecuária Bicho Feliz,Juiz de Fora,Zona da Mata,-21.78585,-43.33436,285.2
+C031,Casa de Ração Quatro Patas,Varginha,Sul de Minas,-21.52319,-45.45009,298.1
+C032,Clínica Veterinária Pet Vida,Ipatinga,Vale do Aço,-19.45468,-42.52861,218.2
+C033,Casa de Ração Patinhas,Teófilo Otoni,Vale do Mucuri,-17.85101,-41.51371,458.9
+C034,Agropecuária Cão Amigo,Sete Lagoas,Central,-19.48616,-44.27874,71.3
+C035,Agropecuária Patinhas,Betim,Central,-19.99574,-44.19213,21.5
+C036,Agropecuária Focinho,Montes Claros,Norte de Minas,-16.70842,-43.88575,466.2
+C037,Casa de Ração Quatro Patas,Varginha,Sul de Minas,-21.56715,-45.45206,303.2
+C038,Pet Shop Bom Pasto,Uberlândia,Triângulo Mineiro,-18.90155,-48.29858,598.0
+C039,Pet Shop Bom Pasto,Divinópolis,Oeste,-20.14459,-44.89198,118.5
+C040,Clínica Veterinária Bichos & Cia,Varginha,Sul de Minas,-21.54123,-45.45636,300.7
+C041,Casa de Ração Bicho Feliz,Patos de Minas,Alto Paranaíba,-18.59508,-46.53859,390.6
+C042,Pet Shop Rabo Abanando,Divinópolis,Oeste,-20.15329,-44.90501,120.5
+C043,Pet Shop Patinhas,Uberaba,Triângulo Mineiro,-19.72864,-47.95413,531.7
+C044,Casa de Ração Rabo Abanando,Ipatinga,Vale do Aço,-19.44908,-42.56002,214.4
+C045,Casa de Ração Amigo Fiel,Betim,Central,-19.97594,-44.22648,24.9
+C046,Casa de Ração Focinho,Teófilo Otoni,Vale do Mucuri,-17.87409,-41.49296,458.9
+C047,Casa de Ração Bicho Feliz,Divinópolis,Oeste,-20.11256,-44.86027,113.2
+C048,Pet Shop Vila Pet,Betim,Central,-19.98694,-44.22649,25.4
+C049,Agropecuária Amigo Fiel,Ouro Preto,Central,-20.41699,-43.50139,102.5
+C050,Pet Shop Bom Pasto,Governador Valadares,Vale do Rio Doce,-18.87519,-41.96885,322.1
+C051,Agropecuária Cão Amigo,Patos de Minas,Alto Paranaíba,-18.58577,-46.4935,385.9
+C052,Clínica Veterinária Pata Branca,Conselheiro Lafaiete,Campo das Vertentes,-20.65284,-43.79485,110.1
+C053,Clínica Veterinária Pet Vida,Sete Lagoas,Central,-19.44982,-44.26115,75.1
+C054,Pet Shop Amigo Fiel,Belo Horizonte,Central,-19.91127,-43.94257,14.8
+C055,Pet Shop Toca do Gato,Formiga,Oeste,-20.43009,-45.40023,196.9
+C056,Pet Shop Pata Branca,Betim,Central,-19.98409,-44.174,18.6
+C057,Clínica Veterinária Cão Amigo,Sete Lagoas,Central,-19.4729,-44.25371,71.7
+C058,Clínica Veterinária Pata Branca,Governador Valadares,Vale do Rio Doce,-18.83157,-41.94826,327.6
+C059,Pet Shop Pata Branca,Varginha,Sul de Minas,-21.52366,-45.45194,298.3
+C060,Agropecuária Vila Pet,Belo Horizonte,Central,-19.91681,-43.95366,13.2
