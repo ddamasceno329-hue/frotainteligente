@@ -32,6 +32,7 @@ O objetivo é tornar a distribuição eficiente **com os 4 furgões atuais**, pa
 
 - [x] **Versão 1:** gerador de dados fictícios (veículos, motoristas, produtos, clientes e pedidos)
 - [x] Análise dos dados: onde está o desperdício ([notebook](analise_bom_faro.ipynb))
+- [x] Banco de dados SQL: dados no SQLite e perguntas da análise respondidas com SQL ([notebook](dia2_sql_bom_faro.ipynb))
 - [ ] **Versão 2:** painel com mapa e rastreamento simulado
 - [ ] **Versão 3:** otimização de rotas e frete de retorno
 - [ ] **Versão 4:** previsão de entregas e assistente com IA para motoristas
@@ -54,6 +55,8 @@ Os arquivos são criados na pasta `dados/`:
 | `clientes.csv` | 60 clientes em 22 cidades de Minas, com coordenadas |
 | `pedidos.csv` | 3 meses de pedidos, com km, diesel, ocupação e status |
 
+Os 5 CSVs também estão na raiz do repositório, prontos para usar no notebook do Dia 2 sem rodar o gerador.
+
 ## Resultados da análise
 
 A análise completa está no notebook [`analise_bom_faro.ipynb`](analise_bom_faro.ipynb), feito com pandas e matplotlib.
@@ -72,6 +75,20 @@ A análise completa está no notebook [`analise_bom_faro.ipynb`](analise_bom_far
 
 **Conclusão:** com um dia fixo de entrega por região, a empresa reduz as viagens em 65% e o gasto com diesel em 51% (cerca de R$ 80 mil em 3 meses). Assim, os 4 furgões atuais conseguem atender muito mais pedidos antes de ser preciso comprar novos veículos.
 
+## Banco de dados SQL
+
+Os 5 CSVs foram para um banco **SQLite** (`bom_faro.db`), e as perguntas da análise foram respondidas com SQL: `SELECT`, `WHERE`, `GROUP BY`, `JOIN`, `ORDER BY` e `LIMIT`. Notebook: [`dia2_sql_bom_faro.ipynb`](dia2_sql_bom_faro.ipynb).
+
+**Validação:** o faturamento por mês calculado em SQL e em pandas bateu em todos os meses.
+
+| Mês | Dias com dados | Pedidos por dia | Ticket médio |
+|---|---|---|---|
+| set/2026 | 30 | 5,6 | R\$ 3.119 |
+| out/2026 | 31 | 5,2 | R\$ 3.145 |
+| nov/2026 | 28 | 5,1 | R\$ 2.754 |
+
+**Achado:** por dia, novembro faturou cerca de 13% menos que outubro. O número de pedidos se manteve; o que caiu foi o valor de cada pedido. **A queda veio de pedidos menores, não de menos pedidos.**
+
 ## Tecnologias
 
-Python · pandas · matplotlib · Google Colab · Git e GitHub
+Python · pandas · matplotlib · SQL e SQLite · Google Colab · Git e GitHub
