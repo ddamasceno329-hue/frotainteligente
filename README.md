@@ -33,6 +33,7 @@ O objetivo é tornar a distribuição eficiente **com os 4 furgões atuais**, pa
 - [x] **Versão 1:** gerador de dados fictícios (veículos, motoristas, produtos, clientes e pedidos)
 - [x] Análise dos dados: onde está o desperdício ([notebook](analise_bom_faro.ipynb))
 - [x] Banco de dados SQL: dados no SQLite e perguntas da análise respondidas com SQL ([notebook](dia2_sql_bom_faro.ipynb))
+- [x] Mapa de clientes por região ([notebook](dia3_mapa_bom_faro.ipynb) · [mapa](mapa_clientes_bom_faro.html))
 - [ ] **Versão 2:** painel com mapa e rastreamento simulado
 - [ ] **Versão 3:** otimização de rotas e frete de retorno
 - [ ] **Versão 4:** previsão de entregas e assistente com IA para motoristas
@@ -89,6 +90,20 @@ Os 5 CSVs foram para um banco **SQLite** (`bom_faro.db`), e as perguntas da aná
 
 **Achado:** por dia, novembro faturou cerca de 13% menos que outubro. O número de pedidos se manteve; o que caiu foi o valor de cada pedido. **A queda veio de pedidos menores, não de menos pedidos.**
 
-## Tecnologias
+## Mapa de clientes
 
-Python · pandas · matplotlib · SQL e SQLite · Google Colab · Git e GitHub
+Mapa interativo ([`mapa_clientes_bom_faro.html`](mapa_clientes_bom_faro.html)) com os 60 clientes coloridos pelas 11 regiões de Minas e com tamanho pelo faturamento. Notebook: [`dia3_mapa_bom_faro.ipynb`](dia3_mapa_bom_faro.ipynb).
+
+| Região | Clientes | Faturamento | Distância média |
+|---|---|---|---|
+| Central | 19 | R\$ 408.743 | 50 km |
+| Sul de Minas | 10 | R\$ 245.769 | 332 km |
+| Oeste | 8 | R\$ 216.921 | 126 km |
+| Campo das Vertentes | 4 | R\$ 109.382 | 130 km |
+| Triângulo Mineiro | 4 | R\$ 106.035 | 568 km |
+
+**Achado:** Central, Sul de Minas e Oeste somam cerca de 61% do faturamento. O Sul de Minas é a 2ª região e fica a 332 km da fábrica: candidato a dia fixo de rota ou centro de distribuição.
+
+> Para ver o mapa, baixe o arquivo `.html` e abra no navegador.
+
+Python · pandas · matplotlib · SQL e SQLite · folium · Google Colab · Git e GitHub
