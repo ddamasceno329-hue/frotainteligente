@@ -1,0 +1,1127 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_262679a0b4209104c069a3da8a6f9806 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_262679a0b4209104c069a3da8a6f9806" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_262679a0b4209104c069a3da8a6f9806 = L.map(
+                "map_262679a0b4209104c069a3da8a6f9806",
+                {
+                    center: [0.0, 0.0],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 1,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_04f7c7ee7aaaa9a08c53276db0292fe8 = L.tileLayer(
+                "https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}",
+                {
+  "minZoom": 0,
+  "maxZoom": 18,
+  "maxNativeZoom": 18,
+  "noWrap": false,
+  "attribution": "Esri",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_04f7c7ee7aaaa9a08c53276db0292fe8.addTo(map_262679a0b4209104c069a3da8a6f9806);
+        
+    
+            var tile_layer_bdc72f92b42787480e155c1f235e6dcc = L.tileLayer(
+                "https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Reference/MapServer/tile/{z}/{y}/{x}",
+                {
+  "minZoom": 0,
+  "maxZoom": 18,
+  "maxNativeZoom": 18,
+  "noWrap": false,
+  "attribution": "Esri",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_bdc72f92b42787480e155c1f235e6dcc.addTo(map_262679a0b4209104c069a3da8a6f9806);
+        
+    
+            var marker_b9fb5957ff0927ac6014ca81ec9f54b6 = L.marker(
+                [-19.9317, -44.0536],
+                {
+}
+            ).addTo(map_262679a0b4209104c069a3da8a6f9806);
+        
+    
+            var icon_a22e42671689c57bdc769c63b6e92ced = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "industry",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_b9fb5957ff0927ac6014ca81ec9f54b6.bindTooltip(
+                `<div>
+                     Fábrica Bom Faro (Contagem)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_b9fb5957ff0927ac6014ca81ec9f54b6.setIcon(icon_a22e42671689c57bdc769c63b6e92ced);
+            
+    
+            var circle_marker_ad345b9110ca56575a1776ea67ecbeec = L.circleMarker(
+                [-20.11023, -44.88825],
+                {"bubblingMouseEvents": true, "color": "#9467bd", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#9467bd", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 20.0, "stroke": true, "weight": 3}
+            ).addTo(map_262679a0b4209104c069a3da8a6f9806);
+        
+    
+            circle_marker_ad345b9110ca56575a1776ea67ecbeec.bindTooltip(
+                `<div>
+                     Pet Shop Bom Pasto (Divinópolis) · 16 pedidos · R$ 49.355
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_82aaac6fd5c588cbee62c1c0b0ec7f07 = L.circleMarker(
+                [-20.40394, -43.51734],
+                {"bubblingMouseEvents": true, "color": "#2ca02c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2ca02c", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 19.33564417014838, "stroke": true, "weight": 3}
+            ).addTo(map_262679a0b4209104c069a3da8a6f9806);
+        
+    
+            circle_marker_82aaac6fd5c588cbee62c1c0b0ec7f07.bindTooltip(
+                `<div>
+                     Clínica Veterinária Quatro Patas (Ouro Preto) · 17 pedidos · R$ 45.342
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_77fde3c107cffe450e332376094292c8 = L.circleMarker(
+                [-18.90155, -48.29858],
+                {"bubblingMouseEvents": true, "color": "#e377c2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e377c2", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 18.879078768887496, "stroke": true, "weight": 3}
+            ).addTo(map_262679a0b4209104c069a3da8a6f9806);
+        
+    
+            circle_marker_77fde3c107cffe450e332376094292c8.bindTooltip(
+                `<div>
+                     Pet Shop Bom Pasto (Uberlândia) · 13 pedidos · R$ 42.682
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_81ec94c830179a4459f25071c5650b35 = L.circleMarker(
+                [-21.57331, -45.43391],
+                {"bubblingMouseEvents": true, "color": "#8c564b", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#8c564b", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 18.49160016981951, "stroke": true, "weight": 3}
+            ).addTo(map_262679a0b4209104c069a3da8a6f9806);
+        
+    
+            circle_marker_81ec94c830179a4459f25071c5650b35.bindTooltip(
+                `<div>
+                     Casa de Ração Amigo Fiel (Varginha) · 10 pedidos · R$ 40.488
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_4b1f793fddacc87a0166486ce3173917 = L.circleMarker(
+                [-21.53248, -45.43467],
+                {"bubblingMouseEvents": true, "color": "#8c564b", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#8c564b", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 18.00286579920747, "stroke": true, "weight": 3}
+            ).addTo(map_262679a0b4209104c069a3da8a6f9806);
+        
+    
+            circle_marker_4b1f793fddacc87a0166486ce3173917.bindTooltip(
+                `<div>
+                     Pet Shop Pet Vida (Varginha) · 11 pedidos · R$ 37.803
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_2fa956d934af8d34a6f83751799c65cd = L.circleMarker(
+                [-19.96101, -44.1973],
+                {"bubblingMouseEvents": true, "color": "#2ca02c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2ca02c", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 17.928306524494587, "stroke": true, "weight": 3}
+            ).addTo(map_262679a0b4209104c069a3da8a6f9806);
+        
+    
+            circle_marker_2fa956d934af8d34a6f83751799c65cd.bindTooltip(
+                `<div>
+                     Agropecuária Rabo Abanando (Betim) · 10 pedidos · R$ 37.402
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_ca97192889ed5146b4fcbaff9f296d3b = L.circleMarker(
+                [-18.59508, -46.53859],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 17.67601233830059, "stroke": true, "weight": 3}
+            ).addTo(map_262679a0b4209104c069a3da8a6f9806);
+        
+    
+            circle_marker_ca97192889ed5146b4fcbaff9f296d3b.bindTooltip(
+                `<div>
+                     Casa de Ração Bicho Feliz (Patos de Minas) · 9 pedidos · R$ 36.059
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_21e756bf9ca6e1a4ba862d291c7ffcc9 = L.circleMarker(
+                [-19.89732, -43.91318],
+                {"bubblingMouseEvents": true, "color": "#2ca02c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2ca02c", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 17.656029296957684, "stroke": true, "weight": 3}
+            ).addTo(map_262679a0b4209104c069a3da8a6f9806);
+        
+    
+            circle_marker_21e756bf9ca6e1a4ba862d291c7ffcc9.bindTooltip(
+                `<div>
+                     Pet Shop Vila Pet (Belo Horizonte) · 12 pedidos · R$ 35.954
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_261f68240cfb886992195b65a7298ce7 = L.circleMarker(
+                [-21.21024, -43.76289],
+                {"bubblingMouseEvents": true, "color": "#ff7f0e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff7f0e", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 17.567987468322695, "stroke": true, "weight": 3}
+            ).addTo(map_262679a0b4209104c069a3da8a6f9806);
+        
+    
+            circle_marker_261f68240cfb886992195b65a7298ce7.bindTooltip(
+                `<div>
+                     Clínica Veterinária Cão Amigo (Barbacena) · 11 pedidos · R$ 35.492
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_a43d8bc191ff6d374d3245fc9e949191 = L.circleMarker(
+                [-19.91681, -43.95366],
+                {"bubblingMouseEvents": true, "color": "#2ca02c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2ca02c", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 17.257750655480507, "stroke": true, "weight": 3}
+            ).addTo(map_262679a0b4209104c069a3da8a6f9806);
+        
+    
+            circle_marker_a43d8bc191ff6d374d3245fc9e949191.bindTooltip(
+                `<div>
+                     Agropecuária Vila Pet (Belo Horizonte) · 9 pedidos · R$ 33.887
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_fb4c8ae0373f0852c24280b415e62cfe = L.circleMarker(
+                [-20.15329, -44.90501],
+                {"bubblingMouseEvents": true, "color": "#9467bd", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#9467bd", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 16.882510013828572, "stroke": true, "weight": 3}
+            ).addTo(map_262679a0b4209104c069a3da8a6f9806);
+        
+    
+            circle_marker_fb4c8ae0373f0852c24280b415e62cfe.bindTooltip(
+                `<div>
+                     Pet Shop Rabo Abanando (Divinópolis) · 9 pedidos · R$ 31.996
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_0bf2e29c0320e13cabd20db85c8f9deb = L.circleMarker(
+                [-20.11256, -44.86027],
+                {"bubblingMouseEvents": true, "color": "#9467bd", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#9467bd", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 16.832305035856137, "stroke": true, "weight": 3}
+            ).addTo(map_262679a0b4209104c069a3da8a6f9806);
+        
+    
+            circle_marker_0bf2e29c0320e13cabd20db85c8f9deb.bindTooltip(
+                `<div>
+                     Casa de Ração Bicho Feliz (Divinópolis) · 10 pedidos · R$ 31.747
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_92f111b743e64eb65d55988f45bb9ad3 = L.circleMarker(
+                [-20.15333, -44.90708],
+                {"bubblingMouseEvents": true, "color": "#9467bd", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#9467bd", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 16.779346081050246, "stroke": true, "weight": 3}
+            ).addTo(map_262679a0b4209104c069a3da8a6f9806);
+        
+    
+            circle_marker_92f111b743e64eb65d55988f45bb9ad3.bindTooltip(
+                `<div>
+                     Clínica Veterinária Patinhas (Divinópolis) · 10 pedidos · R$ 31.486
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_2274ae8ef8e684c930f0f7fb7e87ca54 = L.circleMarker(
+                [-21.8102, -46.56723],
+                {"bubblingMouseEvents": true, "color": "#8c564b", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#8c564b", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 16.407801457107176, "stroke": true, "weight": 3}
+            ).addTo(map_262679a0b4209104c069a3da8a6f9806);
+        
+    
+            circle_marker_2274ae8ef8e684c930f0f7fb7e87ca54.bindTooltip(
+                `<div>
+                     Agropecuária Bom Pasto (Poços de Caldas) · 9 pedidos · R$ 29.681
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_4d1101dba75a3b3f8c94b8314c19d44a = L.circleMarker(
+                [-19.99574, -44.19213],
+                {"bubblingMouseEvents": true, "color": "#2ca02c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2ca02c", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 16.33556410957329, "stroke": true, "weight": 3}
+            ).addTo(map_262679a0b4209104c069a3da8a6f9806);
+        
+    
+            circle_marker_4d1101dba75a3b3f8c94b8314c19d44a.bindTooltip(
+                `<div>
+                     Agropecuária Patinhas (Betim) · 9 pedidos · R$ 29.337
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_e7677b08f4f6da94474b29fcc69c31aa = L.circleMarker(
+                [-20.41699, -43.50139],
+                {"bubblingMouseEvents": true, "color": "#2ca02c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2ca02c", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 16.324626757323195, "stroke": true, "weight": 3}
+            ).addTo(map_262679a0b4209104c069a3da8a6f9806);
+        
+    
+            circle_marker_e7677b08f4f6da94474b29fcc69c31aa.bindTooltip(
+                `<div>
+                     Agropecuária Amigo Fiel (Ouro Preto) · 12 pedidos · R$ 29.285
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_b497843ca0ee607f99e7769e1d389b78 = L.circleMarker(
+                [-18.87519, -41.96885],
+                {"bubblingMouseEvents": true, "color": "#7f7f7f", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#7f7f7f", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 16.13705566794256, "stroke": true, "weight": 3}
+            ).addTo(map_262679a0b4209104c069a3da8a6f9806);
+        
+    
+            circle_marker_b497843ca0ee607f99e7769e1d389b78.bindTooltip(
+                `<div>
+                     Pet Shop Bom Pasto (Governador Valadares) · 7 pedidos · R$ 28.400
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_2ed652dbceeee5ad0d2ec21ba4ae352b = L.circleMarker(
+                [-21.78455, -43.37717],
+                {"bubblingMouseEvents": true, "color": "#393b79", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#393b79", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 16.126409782154294, "stroke": true, "weight": 3}
+            ).addTo(map_262679a0b4209104c069a3da8a6f9806);
+        
+    
+            circle_marker_2ed652dbceeee5ad0d2ec21ba4ae352b.bindTooltip(
+                `<div>
+                     Pet Shop Bicho Feliz (Juiz de Fora) · 11 pedidos · R$ 28.350
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_44d04862b56217fa3f74de89e6a59324 = L.circleMarker(
+                [-19.45468, -42.52861],
+                {"bubblingMouseEvents": true, "color": "#17becf", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#17becf", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 16.099625485040193, "stroke": true, "weight": 3}
+            ).addTo(map_262679a0b4209104c069a3da8a6f9806);
+        
+    
+            circle_marker_44d04862b56217fa3f74de89e6a59324.bindTooltip(
+                `<div>
+                     Clínica Veterinária Pet Vida (Ipatinga) · 8 pedidos · R$ 28.225
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_2c1e3d3ecd1bc1608d31583b4f567049 = L.circleMarker(
+                [-21.7791, -46.55778],
+                {"bubblingMouseEvents": true, "color": "#8c564b", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#8c564b", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 16.07456461183629, "stroke": true, "weight": 3}
+            ).addTo(map_262679a0b4209104c069a3da8a6f9806);
+        
+    
+            circle_marker_2c1e3d3ecd1bc1608d31583b4f567049.bindTooltip(
+                `<div>
+                     Clínica Veterinária Bichos & Cia (Poços de Caldas) · 9 pedidos · R$ 28.108
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_22435ae6ff924590da9cc602fcfd941e = L.circleMarker(
+                [-16.70842, -43.88575],
+                {"bubblingMouseEvents": true, "color": "#d62728", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d62728", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 16.015375160403508, "stroke": true, "weight": 3}
+            ).addTo(map_262679a0b4209104c069a3da8a6f9806);
+        
+    
+            circle_marker_22435ae6ff924590da9cc602fcfd941e.bindTooltip(
+                `<div>
+                     Agropecuária Focinho (Montes Claros) · 10 pedidos · R$ 27.834
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_7f28cdf45d56b149709dc2fe9dfc79b6 = L.circleMarker(
+                [-21.78585, -43.33436],
+                {"bubblingMouseEvents": true, "color": "#393b79", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#393b79", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 15.972561971447238, "stroke": true, "weight": 3}
+            ).addTo(map_262679a0b4209104c069a3da8a6f9806);
+        
+    
+            circle_marker_7f28cdf45d56b149709dc2fe9dfc79b6.bindTooltip(
+                `<div>
+                     Agropecuária Bicho Feliz (Juiz de Fora) · 8 pedidos · R$ 27.636
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_59e10d496fd1e338d7e14d5314781077 = L.circleMarker(
+                [-20.16031, -44.86279],
+                {"bubblingMouseEvents": true, "color": "#9467bd", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#9467bd", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 15.913388196724597, "stroke": true, "weight": 3}
+            ).addTo(map_262679a0b4209104c069a3da8a6f9806);
+        
+    
+            circle_marker_59e10d496fd1e338d7e14d5314781077.bindTooltip(
+                `<div>
+                     Pet Shop Cão Amigo (Divinópolis) · 8 pedidos · R$ 27.363
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_c325041003f1677cfc8f7ae9177f08ef = L.circleMarker(
+                [-20.64143, -43.81961],
+                {"bubblingMouseEvents": true, "color": "#ff7f0e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff7f0e", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 15.61210410209761, "stroke": true, "weight": 3}
+            ).addTo(map_262679a0b4209104c069a3da8a6f9806);
+        
+    
+            circle_marker_c325041003f1677cfc8f7ae9177f08ef.bindTooltip(
+                `<div>
+                     Agropecuária Vila Pet (Conselheiro Lafaiete) · 11 pedidos · R$ 25.997
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_8150b7e4bde2f3729d8232bdd003b9a8 = L.circleMarker(
+                [-21.52366, -45.45194],
+                {"bubblingMouseEvents": true, "color": "#8c564b", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#8c564b", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 15.541088517465479, "stroke": true, "weight": 3}
+            ).addTo(map_262679a0b4209104c069a3da8a6f9806);
+        
+    
+            circle_marker_8150b7e4bde2f3729d8232bdd003b9a8.bindTooltip(
+                `<div>
+                     Pet Shop Pata Branca (Varginha) · 8 pedidos · R$ 25.680
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_eacde6385ce7215b3f8d0ae2b9794e3e = L.circleMarker(
+                [-20.65284, -43.79485],
+                {"bubblingMouseEvents": true, "color": "#ff7f0e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff7f0e", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 15.413714822393139, "stroke": true, "weight": 3}
+            ).addTo(map_262679a0b4209104c069a3da8a6f9806);
+        
+    
+            circle_marker_eacde6385ce7215b3f8d0ae2b9794e3e.bindTooltip(
+                `<div>
+                     Clínica Veterinária Pata Branca (Conselheiro Lafaiete) · 8 pedidos · R$ 25.116
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_2b81ee425e696d84d099cad0451af0f7 = L.circleMarker(
+                [-19.97594, -44.22648],
+                {"bubblingMouseEvents": true, "color": "#2ca02c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2ca02c", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 15.285707862946323, "stroke": true, "weight": 3}
+            ).addTo(map_262679a0b4209104c069a3da8a6f9806);
+        
+    
+            circle_marker_2b81ee425e696d84d099cad0451af0f7.bindTooltip(
+                `<div>
+                     Casa de Ração Amigo Fiel (Betim) · 8 pedidos · R$ 24.556
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_f2b37e3c82848c94abdaef945211fd8e = L.circleMarker(
+                [-17.87409, -41.49296],
+                {"bubblingMouseEvents": true, "color": "#bcbd22", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#bcbd22", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 15.217250190671637, "stroke": true, "weight": 3}
+            ).addTo(map_262679a0b4209104c069a3da8a6f9806);
+        
+    
+            circle_marker_f2b37e3c82848c94abdaef945211fd8e.bindTooltip(
+                `<div>
+                     Casa de Ração Focinho (Teófilo Otoni) · 7 pedidos · R$ 24.259
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_74a5c35c1a6a79831abce69152b163df = L.circleMarker(
+                [-19.77024, -47.93868],
+                {"bubblingMouseEvents": true, "color": "#e377c2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e377c2", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 15.131540372982677, "stroke": true, "weight": 3}
+            ).addTo(map_262679a0b4209104c069a3da8a6f9806);
+        
+    
+            circle_marker_74a5c35c1a6a79831abce69152b163df.bindTooltip(
+                `<div>
+                     Clínica Veterinária Vila Pet (Uberaba) · 8 pedidos · R$ 23.889
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_ee534cc33dcdf421ef078c1b82fdb06c = L.circleMarker(
+                [-18.55801, -46.52719],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 15.040515400200032, "stroke": true, "weight": 3}
+            ).addTo(map_262679a0b4209104c069a3da8a6f9806);
+        
+    
+            circle_marker_ee534cc33dcdf421ef078c1b82fdb06c.bindTooltip(
+                `<div>
+                     Casa de Ração Bom Pasto (Patos de Minas) · 8 pedidos · R$ 23.500
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_0970896354e26ee59b38a8760d4a8c31 = L.circleMarker(
+                [-20.63613, -43.79604],
+                {"bubblingMouseEvents": true, "color": "#ff7f0e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff7f0e", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 14.869378667505629, "stroke": true, "weight": 3}
+            ).addTo(map_262679a0b4209104c069a3da8a6f9806);
+        
+    
+            circle_marker_0970896354e26ee59b38a8760d4a8c31.bindTooltip(
+                `<div>
+                     Agropecuária Bicho Feliz (Conselheiro Lafaiete) · 11 pedidos · R$ 22.777
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_15e51be39ff35a19f5a1980122fbe395 = L.circleMarker(
+                [-19.46112, -42.53345],
+                {"bubblingMouseEvents": true, "color": "#17becf", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#17becf", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 14.818509396239142, "stroke": true, "weight": 3}
+            ).addTo(map_262679a0b4209104c069a3da8a6f9806);
+        
+    
+            circle_marker_15e51be39ff35a19f5a1980122fbe395.bindTooltip(
+                `<div>
+                     Agropecuária Toca do Gato (Ipatinga) · 8 pedidos · R$ 22.565
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_af58a1b8d9ae887fe89a2ad5dfaf569a = L.circleMarker(
+                [-21.55626, -45.40513],
+                {"bubblingMouseEvents": true, "color": "#8c564b", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#8c564b", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 14.783693686979433, "stroke": true, "weight": 3}
+            ).addTo(map_262679a0b4209104c069a3da8a6f9806);
+        
+    
+            circle_marker_af58a1b8d9ae887fe89a2ad5dfaf569a.bindTooltip(
+                `<div>
+                     Casa de Ração Bicho Feliz (Varginha) · 7 pedidos · R$ 22.420
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_d07479588a3be8a0767dfcd3d4f766a9 = L.circleMarker(
+                [-19.91127, -43.94257],
+                {"bubblingMouseEvents": true, "color": "#2ca02c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2ca02c", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 14.612789774953638, "stroke": true, "weight": 3}
+            ).addTo(map_262679a0b4209104c069a3da8a6f9806);
+        
+    
+            circle_marker_d07479588a3be8a0767dfcd3d4f766a9.bindTooltip(
+                `<div>
+                     Pet Shop Amigo Fiel (Belo Horizonte) · 6 pedidos · R$ 21.715
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_72f4c7dc1d9ac8b27729545751880064 = L.circleMarker(
+                [-20.16821, -44.90688],
+                {"bubblingMouseEvents": true, "color": "#9467bd", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#9467bd", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 14.468833253386332, "stroke": true, "weight": 3}
+            ).addTo(map_262679a0b4209104c069a3da8a6f9806);
+        
+    
+            circle_marker_72f4c7dc1d9ac8b27729545751880064.bindTooltip(
+                `<div>
+                     Pet Shop Toca do Gato (Divinópolis) · 7 pedidos · R$ 21.130
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_1f33702791a1dece7f7570b85a18e9b7 = L.circleMarker(
+                [-19.92243, -43.96251],
+                {"bubblingMouseEvents": true, "color": "#2ca02c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2ca02c", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 14.243324365051732, "stroke": true, "weight": 3}
+            ).addTo(map_262679a0b4209104c069a3da8a6f9806);
+        
+    
+            circle_marker_1f33702791a1dece7f7570b85a18e9b7.bindTooltip(
+                `<div>
+                     Casa de Ração Patinhas (Belo Horizonte) · 7 pedidos · R$ 20.229
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_99a1b7905527d9cff8bd696b8098a08c = L.circleMarker(
+                [-19.44982, -44.26115],
+                {"bubblingMouseEvents": true, "color": "#2ca02c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2ca02c", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 14.1935797294571, "stroke": true, "weight": 3}
+            ).addTo(map_262679a0b4209104c069a3da8a6f9806);
+        
+    
+            circle_marker_99a1b7905527d9cff8bd696b8098a08c.bindTooltip(
+                `<div>
+                     Clínica Veterinária Pet Vida (Sete Lagoas) · 8 pedidos · R$ 20.033
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_6e82e31e0cff8bfba7a4422d0f1831fc = L.circleMarker(
+                [-19.44745, -42.5542],
+                {"bubblingMouseEvents": true, "color": "#17becf", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#17becf", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 14.171727204884624, "stroke": true, "weight": 3}
+            ).addTo(map_262679a0b4209104c069a3da8a6f9806);
+        
+    
+            circle_marker_6e82e31e0cff8bfba7a4422d0f1831fc.bindTooltip(
+                `<div>
+                     Agropecuária Toca do Gato (Ipatinga) · 7 pedidos · R$ 19.947
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_bb693aa8e847ae4bdd76957671c2d513 = L.circleMarker(
+                [-19.72864, -47.95413],
+                {"bubblingMouseEvents": true, "color": "#e377c2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e377c2", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 14.13650655203279, "stroke": true, "weight": 3}
+            ).addTo(map_262679a0b4209104c069a3da8a6f9806);
+        
+    
+            circle_marker_bb693aa8e847ae4bdd76957671c2d513.bindTooltip(
+                `<div>
+                     Pet Shop Patinhas (Uberaba) · 8 pedidos · R$ 19.809
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_96da9c773311ea8ed8ea964b3f6f65eb = L.circleMarker(
+                [-18.9094, -48.25647],
+                {"bubblingMouseEvents": true, "color": "#e377c2", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e377c2", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 14.096669035809581, "stroke": true, "weight": 3}
+            ).addTo(map_262679a0b4209104c069a3da8a6f9806);
+        
+    
+            circle_marker_96da9c773311ea8ed8ea964b3f6f65eb.bindTooltip(
+                `<div>
+                     Pet Shop Cão Amigo (Uberlândia) · 8 pedidos · R$ 19.654
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_c6767065306c783e46593cc1fb4390f2 = L.circleMarker(
+                [-21.56715, -45.45206],
+                {"bubblingMouseEvents": true, "color": "#8c564b", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#8c564b", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 13.974746150626572, "stroke": true, "weight": 3}
+            ).addTo(map_262679a0b4209104c069a3da8a6f9806);
+        
+    
+            circle_marker_c6767065306c783e46593cc1fb4390f2.bindTooltip(
+                `<div>
+                     Casa de Ração Quatro Patas (Varginha) · 7 pedidos · R$ 19.182
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_7ce68240a845c72993b08572cc61c405 = L.circleMarker(
+                [-17.85101, -41.51371],
+                {"bubblingMouseEvents": true, "color": "#bcbd22", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#bcbd22", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 13.828780118139257, "stroke": true, "weight": 3}
+            ).addTo(map_262679a0b4209104c069a3da8a6f9806);
+        
+    
+            circle_marker_7ce68240a845c72993b08572cc61c405.bindTooltip(
+                `<div>
+                     Casa de Ração Patinhas (Teófilo Otoni) · 6 pedidos · R$ 18.625
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_d89ae093db2982dd59590da719869839 = L.circleMarker(
+                [-18.83157, -41.94826],
+                {"bubblingMouseEvents": true, "color": "#7f7f7f", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#7f7f7f", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 13.770319299944148, "stroke": true, "weight": 3}
+            ).addTo(map_262679a0b4209104c069a3da8a6f9806);
+        
+    
+            circle_marker_d89ae093db2982dd59590da719869839.bindTooltip(
+                `<div>
+                     Clínica Veterinária Pata Branca (Governador Valadares) · 6 pedidos · R$ 18.404
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_3c318cefbcb18cb2c5dc1cbcf81b819c = L.circleMarker(
+                [-19.4729, -44.25371],
+                {"bubblingMouseEvents": true, "color": "#2ca02c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2ca02c", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 13.191333529502439, "stroke": true, "weight": 3}
+            ).addTo(map_262679a0b4209104c069a3da8a6f9806);
+        
+    
+            circle_marker_3c318cefbcb18cb2c5dc1cbcf81b819c.bindTooltip(
+                `<div>
+                     Clínica Veterinária Cão Amigo (Sete Lagoas) · 5 pedidos · R$ 16.287
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_c45588535c92a0abc874592962fed201 = L.circleMarker(
+                [-18.58577, -46.4935],
+                {"bubblingMouseEvents": true, "color": "#1f77b4", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f77b4", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.819720865335148, "stroke": true, "weight": 3}
+            ).addTo(map_262679a0b4209104c069a3da8a6f9806);
+        
+    
+            circle_marker_c45588535c92a0abc874592962fed201.bindTooltip(
+                `<div>
+                     Agropecuária Cão Amigo (Patos de Minas) · 6 pedidos · R$ 14.997
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_2fea2eb1d0c9bb3f1e110d13866f354b = L.circleMarker(
+                [-19.4752, -44.24632],
+                {"bubblingMouseEvents": true, "color": "#2ca02c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2ca02c", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.780347967389647, "stroke": true, "weight": 3}
+            ).addTo(map_262679a0b4209104c069a3da8a6f9806);
+        
+    
+            circle_marker_2fea2eb1d0c9bb3f1e110d13866f354b.bindTooltip(
+                `<div>
+                     Clínica Veterinária Vila Pet (Sete Lagoas) · 5 pedidos · R$ 14.863
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_bc8965c261773e2de1a5bfbafb51175a = L.circleMarker(
+                [-21.5785, -45.4435],
+                {"bubblingMouseEvents": true, "color": "#8c564b", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#8c564b", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.734475622627503, "stroke": true, "weight": 3}
+            ).addTo(map_262679a0b4209104c069a3da8a6f9806);
+        
+    
+            circle_marker_bc8965c261773e2de1a5bfbafb51175a.bindTooltip(
+                `<div>
+                     Agropecuária Bicho Feliz (Varginha) · 5 pedidos · R$ 14.708
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_9c46e4c728e71e578c264ec2b87db3db = L.circleMarker(
+                [-20.43009, -45.40023],
+                {"bubblingMouseEvents": true, "color": "#9467bd", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#9467bd", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.705984283290366, "stroke": true, "weight": 3}
+            ).addTo(map_262679a0b4209104c069a3da8a6f9806);
+        
+    
+            circle_marker_9c46e4c728e71e578c264ec2b87db3db.bindTooltip(
+                `<div>
+                     Pet Shop Toca do Gato (Formiga) · 7 pedidos · R$ 14.613
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_4c47604a4adb423cef0fd6d17b6e72ac = L.circleMarker(
+                [-19.98694, -44.22649],
+                {"bubblingMouseEvents": true, "color": "#2ca02c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2ca02c", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.606094362566978, "stroke": true, "weight": 3}
+            ).addTo(map_262679a0b4209104c069a3da8a6f9806);
+        
+    
+            circle_marker_4c47604a4adb423cef0fd6d17b6e72ac.bindTooltip(
+                `<div>
+                     Pet Shop Vila Pet (Betim) · 5 pedidos · R$ 14.279
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_77024849d9ae999d9572f742d7f1d6ee = L.circleMarker(
+                [-19.99583, -44.19032],
+                {"bubblingMouseEvents": true, "color": "#2ca02c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2ca02c", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.590560890762578, "stroke": true, "weight": 3}
+            ).addTo(map_262679a0b4209104c069a3da8a6f9806);
+        
+    
+            circle_marker_77024849d9ae999d9572f742d7f1d6ee.bindTooltip(
+                `<div>
+                     Clínica Veterinária Patinhas (Betim) · 7 pedidos · R$ 14.228
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_3a573ff77b499a1c22e1a24ea23ff73c = L.circleMarker(
+                [-21.54123, -45.45636],
+                {"bubblingMouseEvents": true, "color": "#8c564b", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#8c564b", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.528448173553377, "stroke": true, "weight": 3}
+            ).addTo(map_262679a0b4209104c069a3da8a6f9806);
+        
+    
+            circle_marker_3a573ff77b499a1c22e1a24ea23ff73c.bindTooltip(
+                `<div>
+                     Clínica Veterinária Bichos & Cia (Varginha) · 4 pedidos · R$ 14.023
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_f0d336967571d7ffd5a4db484a76f260 = L.circleMarker(
+                [-19.44777, -42.55209],
+                {"bubblingMouseEvents": true, "color": "#17becf", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#17becf", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.48494325414376, "stroke": true, "weight": 3}
+            ).addTo(map_262679a0b4209104c069a3da8a6f9806);
+        
+    
+            circle_marker_f0d336967571d7ffd5a4db484a76f260.bindTooltip(
+                `<div>
+                     Agropecuária Bicho Feliz (Ipatinga) · 4 pedidos · R$ 13.880
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_35b6462b361fbe061b29e05cea51a31e = L.circleMarker(
+                [-19.98409, -44.174],
+                {"bubblingMouseEvents": true, "color": "#2ca02c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2ca02c", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.431192316030433, "stroke": true, "weight": 3}
+            ).addTo(map_262679a0b4209104c069a3da8a6f9806);
+        
+    
+            circle_marker_35b6462b361fbe061b29e05cea51a31e.bindTooltip(
+                `<div>
+                     Pet Shop Pata Branca (Betim) · 5 pedidos · R$ 13.705
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_48a3bb40a39f6520533b73768268ecfa = L.circleMarker(
+                [-21.52319, -45.45009],
+                {"bubblingMouseEvents": true, "color": "#8c564b", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#8c564b", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.421866879478449, "stroke": true, "weight": 3}
+            ).addTo(map_262679a0b4209104c069a3da8a6f9806);
+        
+    
+            circle_marker_48a3bb40a39f6520533b73768268ecfa.bindTooltip(
+                `<div>
+                     Casa de Ração Quatro Patas (Varginha) · 5 pedidos · R$ 13.674
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_08b5e8cb2a168f59fbad246d1c01f69b = L.circleMarker(
+                [-20.41883, -43.47425],
+                {"bubblingMouseEvents": true, "color": "#2ca02c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2ca02c", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.330248925694764, "stroke": true, "weight": 3}
+            ).addTo(map_262679a0b4209104c069a3da8a6f9806);
+        
+    
+            circle_marker_08b5e8cb2a168f59fbad246d1c01f69b.bindTooltip(
+                `<div>
+                     Clínica Veterinária Quatro Patas (Ouro Preto) · 6 pedidos · R$ 13.379
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_9fb2b4537226ddc230fe73a2fe728ffb = L.circleMarker(
+                [-19.48616, -44.27874],
+                {"bubblingMouseEvents": true, "color": "#2ca02c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2ca02c", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 11.717632761432538, "stroke": true, "weight": 3}
+            ).addTo(map_262679a0b4209104c069a3da8a6f9806);
+        
+    
+            circle_marker_9fb2b4537226ddc230fe73a2fe728ffb.bindTooltip(
+                `<div>
+                     Agropecuária Cão Amigo (Sete Lagoas) · 3 pedidos · R$ 11.483
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_7ab43eb711c5cb0e930ab61d90e08872 = L.circleMarker(
+                [-19.44908, -42.56002],
+                {"bubblingMouseEvents": true, "color": "#17becf", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#17becf", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 11.365916487975227, "stroke": true, "weight": 3}
+            ).addTo(map_262679a0b4209104c069a3da8a6f9806);
+        
+    
+            circle_marker_7ab43eb711c5cb0e930ab61d90e08872.bindTooltip(
+                `<div>
+                     Casa de Ração Rabo Abanando (Ipatinga) · 5 pedidos · R$ 10.460
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_68dc90919d74a0f09e3698acf1b44f63 = L.circleMarker(
+                [-20.14459, -44.89198],
+                {"bubblingMouseEvents": true, "color": "#9467bd", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#9467bd", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10.919761624310729, "stroke": true, "weight": 3}
+            ).addTo(map_262679a0b4209104c069a3da8a6f9806);
+        
+    
+            circle_marker_68dc90919d74a0f09e3698acf1b44f63.bindTooltip(
+                `<div>
+                     Pet Shop Bom Pasto (Divinópolis) · 4 pedidos · R$ 9.232
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_f3b4659eae6f66a55cb8aac415012545 = L.circleMarker(
+                [-20.3739, -43.52664],
+                {"bubblingMouseEvents": true, "color": "#2ca02c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2ca02c", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10.32173297892999, "stroke": true, "weight": 3}
+            ).addTo(map_262679a0b4209104c069a3da8a6f9806);
+        
+    
+            circle_marker_f3b4659eae6f66a55cb8aac415012545.bindTooltip(
+                `<div>
+                     Pet Shop Bichos & Cia (Ouro Preto) · 4 pedidos · R$ 7.705
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_aec613a62a160c67a9166b6023fd2d83 = L.circleMarker(
+                [-19.9442, -43.91915],
+                {"bubblingMouseEvents": true, "color": "#2ca02c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2ca02c", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.130730760898647, "stroke": true, "weight": 3}
+            ).addTo(map_262679a0b4209104c069a3da8a6f9806);
+        
+    
+            circle_marker_aec613a62a160c67a9166b6023fd2d83.bindTooltip(
+                `<div>
+                     Clínica Veterinária Bichos & Cia (Belo Horizonte) · 2 pedidos · R$ 5.075
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            map_262679a0b4209104c069a3da8a6f9806.fitBounds(
+                [[-21.8102, -48.29858], [-16.70842, -41.49296]],
+                {}
+            );
+        
+    
+            tile_layer_04f7c7ee7aaaa9a08c53276db0292fe8.addTo(map_262679a0b4209104c069a3da8a6f9806);
+        
+    
+            tile_layer_bdc72f92b42787480e155c1f235e6dcc.addTo(map_262679a0b4209104c069a3da8a6f9806);
+        
+    
+                marker_b9fb5957ff0927ac6014ca81ec9f54b6.setIcon(icon_a22e42671689c57bdc769c63b6e92ced);
+            
+</script>
+</html>
