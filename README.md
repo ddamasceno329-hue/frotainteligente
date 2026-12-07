@@ -4,6 +4,8 @@ Sistema de gestão de frotas para uma distribuidora de ração, construído em e
 
 > Todos os dados deste projeto são **fictícios**.
 
+🚚 **Painel online:** [frotainteligente-bomfaro.streamlit.app](https://frotainteligente-bomfaro.streamlit.app)
+
 ## A empresa
 
 A **Bom Faro Rações** fabrica ração para cães e gatos em Contagem (MG). Ela vende e entrega em grandes volumes para pet shops, agropecuárias e clínicas veterinárias de todo o estado de Minas Gerais.
@@ -34,7 +36,8 @@ O objetivo é tornar a distribuição eficiente **com os 4 furgões atuais**, pa
 - [x] Análise dos dados: onde está o desperdício ([notebook](analise_bom_faro.ipynb))
 - [x] Banco de dados SQL: dados no SQLite e perguntas da análise respondidas com SQL ([notebook](dia2_sql_bom_faro.ipynb))
 - [x] Mapa de clientes por região ([notebook](dia3_mapa_bom_faro.ipynb) · [mapa](mapa_clientes_bom_faro.html))
-- [ ] **Versão 2:** painel com mapa e rastreamento simulado
+- [x] **Versão 2:** painel com mapa e filtros, publicado no Streamlit Cloud ([abrir o painel](https://frotainteligente-bomfaro.streamlit.app))
+- [ ] Rastreamento simulado dos furgões no painel
 - [ ] **Versão 3:** otimização de rotas e frete de retorno
 - [ ] **Versão 4:** previsão de entregas e assistente com IA para motoristas
 
@@ -106,4 +109,27 @@ Mapa interativo ([`mapa_clientes_bom_faro.html`](mapa_clientes_bom_faro.html)) c
 
 > Para ver o mapa, baixe o arquivo `.html` e abra no navegador.
 
-Python · pandas · matplotlib · SQL e SQLite · folium · Google Colab · Git e GitHub
+## Painel interativo (Streamlit)
+
+O arquivo [`app.py`](app.py) é um painel web feito com **Streamlit**. Ele lê os CSVs, monta um banco SQLite em memória e responde tudo com SQL, como no Dia 2.
+
+**Abra aqui:** [frotainteligente-bomfaro.streamlit.app](https://frotainteligente-bomfaro.streamlit.app), publicado no Streamlit Community Cloud.
+
+- **Filtros** na barra lateral: mês, furgão e região.
+- **Indicadores:** pedidos, faturamento, km rodados, diesel, diesel ÷ vendas, ocupação média e entregas no prazo.
+- **Mapa** (folium, como no Dia 3): clientes coloridos pela região, com tamanho pelo faturamento, e a fábrica em Contagem.
+- **Tabelas:** onde o diesel pesa mais (por região) e o resumo de cada furgão.
+- **Gráfico** de faturamento e diesel por mês, e a lista dos pedidos filtrados para baixar em CSV.
+
+Se o painel ficar só carregando, o dono do app pode reiniciá-lo em share.streamlit.io, em **⋮ → Reboot app**.
+
+Para rodar no computador:
+
+```bash
+pip install -r requirements.txt
+streamlit run app.py
+```
+
+## Tecnologias
+
+Python · pandas · matplotlib · SQL e SQLite · folium · Streamlit · Google Colab · Git e GitHub
