@@ -38,7 +38,8 @@ O objetivo é tornar a distribuição eficiente **com os 4 furgões atuais**, pa
 - [x] Mapa de clientes por região ([notebook](dia3_mapa_bom_faro.ipynb) · [mapa](mapa_clientes_bom_faro.html))
 - [x] **Versão 2:** painel com mapa e filtros, publicado no Streamlit Cloud ([abrir o painel](https://frotainteligente-bomfaro.streamlit.app))
 - [x] Rastreamento simulado dos furgões no painel (página **Rastreamento**)
-- [ ] **Versão 3:** otimização de rotas e frete de retorno
+- [x] Rotas por região com dia fixo, carga do furgão e ordem otimizada (página **Rotas**)
+- [ ] **Versão 3:** escala dos 4 furgões e frete de retorno
 - [ ] **Versão 4:** previsão de entregas e assistente com IA para motoristas
 
 ## Como rodar
@@ -111,7 +112,7 @@ Mapa interativo ([`mapa_clientes_bom_faro.html`](mapa_clientes_bom_faro.html)) c
 
 ## Painel interativo (Streamlit)
 
-O app web é feito com **Streamlit** e tem duas páginas. O [`app.py`](app.py) só monta o menu; cada página tem seu arquivo.
+O app web é feito com **Streamlit** e tem três páginas: Painel, Rastreamento e Rotas. O [`app.py`](app.py) só monta o menu; cada página tem seu arquivo.
 
 A página **Painel** ([`painel.py`](painel.py)) lê os CSVs, monta um banco SQLite em memória e responde tudo com SQL, como no Dia 2.
 
@@ -138,7 +139,29 @@ A página **Rastreamento** ([`rastreamento.py`](rastreamento.py)) mostra os furg
 
 **Regras da simulação:** os furgões saem às 07:00 e fazem os pedidos do dia um depois do outro, cada um numa viagem de ida e volta. Ida e volta duram o tempo registrado no pedido. Descarregar leva 30 min, e carregar de novo na fábrica, mais 30 min. O trajeto é em linha reta.
 
-**Achado:** com 1 pedido = 1 viagem, as entregas não cabem na jornada. Dos 239 dias de trabalho de um furgão, **73% passam de 10 horas** e 28% passam de 24 horas. Na prática, isso vira atraso, hora extra ou entrega empurrada para o dia seguinte. É o problema que a roteirização (Versão 3) vai atacar.
+**Achado:** com 1 pedido = 1 viagem, as entregas não cabem na jornada. Dos 239 dias de trabalho de um furgão, **73% passam de 10 horas** e 28% passam de 24 horas. Na prática, isso vira atraso, hora extra ou entrega empurrada para o dia seguinte. É o problema que a roteirização vai atacar.
+
+## Rotas por região
+
+A página **Rotas** ([`rotas.py`](rotas.py)) mostra as rotas de cada semana no mapa, com as paradas numeradas na ordem. O cálculo fica em [`roteirizacao.py`](roteirizacao.py), em 4 passos:
+
+1. **Dia fixo por região:** os pedidos de uma região na mesma semana saem juntos.
+2. **Carga:** cada rota leva no máximo 1.500 kg.
+3. **Vizinho mais próximo:** a rota começa pelo cliente mais longe e vai sempre para o mais perto que ainda cabe no furgão.
+4. **2-opt:** inverte pedaços da rota enquanto o caminho diminuir.
+
+As regras de tempo são as mesmas do gerador de dados (60 km/h, mais saída e trânsito em cada trecho), para comparar com hoje de igual para igual.
+
+| 3 meses | Hoje (1 pedido = 1 viagem) | Dia 1: estimativa | **Dia 6: rotas montadas** |
+| --- | --- | --- | --- |
+| Viagens | 474 | 166 | **167** |
+| Km rodados | 206.548 | 100.633 | **90.345** |
+| Diesel (R$) | 155.883 | 75.634 | **67.902** |
+| Horas de trabalho | 4.716 | — | **2.134** |
+| Ocupação média | 21% | 58% | **57%** |
+| Uso da frota por semana (de 200 h) | 181% | — | **82%** |
+
+**Achado:** montando as rotas de verdade, o km e o diesel caem 56% (cerca de R$ 88 mil em 3 meses), e o resultado é melhor que a estimativa do Dia 1. Hoje, o trabalho precisaria de 181% da frota. Com as rotas, cabe em 82% dos 4 furgões. Mas 66% das rotas passam de 10 h e precisam de pernoite: acima de uns 250 km da fábrica, nem uma entrega sozinha cabe num dia de ida e volta. Escalar os furgões e os dias para essas rotas é o próximo passo.
 
 ## Tecnologias
 
