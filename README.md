@@ -37,7 +37,7 @@ O objetivo é tornar a distribuição eficiente **com os 4 furgões atuais**, pa
 - [x] Banco de dados SQL: dados no SQLite e perguntas da análise respondidas com SQL ([notebook](dia2_sql_bom_faro.ipynb))
 - [x] Mapa de clientes por região ([notebook](dia3_mapa_bom_faro.ipynb) · [mapa](mapa_clientes_bom_faro.html))
 - [x] **Versão 2:** painel com mapa e filtros, publicado no Streamlit Cloud ([abrir o painel](https://frotainteligente-bomfaro.streamlit.app))
-- [ ] Rastreamento simulado dos furgões no painel
+- [x] Rastreamento simulado dos furgões no painel (página **Rastreamento**)
 - [ ] **Versão 3:** otimização de rotas e frete de retorno
 - [ ] **Versão 4:** previsão de entregas e assistente com IA para motoristas
 
@@ -111,7 +111,9 @@ Mapa interativo ([`mapa_clientes_bom_faro.html`](mapa_clientes_bom_faro.html)) c
 
 ## Painel interativo (Streamlit)
 
-O arquivo [`app.py`](app.py) é um painel web feito com **Streamlit**. Ele lê os CSVs, monta um banco SQLite em memória e responde tudo com SQL, como no Dia 2.
+O app web é feito com **Streamlit** e tem duas páginas. O [`app.py`](app.py) só monta o menu; cada página tem seu arquivo.
+
+A página **Painel** ([`painel.py`](painel.py)) lê os CSVs, monta um banco SQLite em memória e responde tudo com SQL, como no Dia 2.
 
 **Abra aqui:** [frotainteligente-bomfaro.streamlit.app](https://frotainteligente-bomfaro.streamlit.app), publicado no Streamlit Community Cloud.
 
@@ -121,7 +123,7 @@ O arquivo [`app.py`](app.py) é um painel web feito com **Streamlit**. Ele lê o
 - **Tabelas:** onde o diesel pesa mais (por região) e o resumo de cada furgão.
 - **Gráfico** de faturamento e diesel por mês, e a lista dos pedidos filtrados para baixar em CSV.
 
-Se o painel ficar só carregando, o dono do app pode reiniciá-lo em share.streamlit.io, em **⋮ → Reboot app**.
+Se o app ficar só carregando, o dono do app pode reiniciá-lo em share.streamlit.io, em **⋮ → Reboot app**.
 
 Para rodar no computador:
 
@@ -129,6 +131,14 @@ Para rodar no computador:
 pip install -r requirements.txt
 streamlit run app.py
 ```
+
+## Rastreamento simulado
+
+A página **Rastreamento** ([`rastreamento.py`](rastreamento.py)) mostra os furgões andando no mapa ao longo de um dia de entregas. Você escolhe o dia e arrasta o horário. O mapa mostra onde cada furgão está, o caminho já feito e os clientes já atendidos. Uma tabela mostra o que cada motorista está fazendo naquele momento.
+
+**Regras da simulação:** os furgões saem às 07:00 e fazem os pedidos do dia um depois do outro, cada um numa viagem de ida e volta. Ida e volta duram o tempo registrado no pedido. Descarregar leva 30 min, e carregar de novo na fábrica, mais 30 min. O trajeto é em linha reta.
+
+**Achado:** com 1 pedido = 1 viagem, as entregas não cabem na jornada. Dos 239 dias de trabalho de um furgão, **73% passam de 10 horas** e 28% passam de 24 horas. Na prática, isso vira atraso, hora extra ou entrega empurrada para o dia seguinte. É o problema que a roteirização (Versão 3) vai atacar.
 
 ## Tecnologias
 
