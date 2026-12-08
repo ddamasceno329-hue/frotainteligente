@@ -40,7 +40,8 @@ O objetivo é tornar a distribuição eficiente **com os 4 furgões atuais**, pa
 - [x] Rastreamento simulado dos furgões no painel (página **Rastreamento**)
 - [x] Rotas por região com dia fixo, carga do furgão e ordem otimizada (página **Rotas**)
 - [x] **Versão 3:** escala dos 4 furgões e frete de retorno (página **Escala**)
-- [ ] **Versão 4:** previsão de entregas e assistente com IA para motoristas
+- [x] Previsão de atrasos e de demanda com machine learning (página **Previsão**)
+- [ ] **Versão 4:** assistente com IA para motoristas
 
 ## Como rodar
 
@@ -112,7 +113,7 @@ Mapa interativo ([`mapa_clientes_bom_faro.html`](mapa_clientes_bom_faro.html)) c
 
 ## Painel interativo (Streamlit)
 
-O app web é feito com **Streamlit** e tem quatro páginas: Painel, Rastreamento, Rotas e Escala. O [`app.py`](app.py) só monta o menu; cada página tem seu arquivo.
+O app web é feito com **Streamlit** e tem cinco páginas: Painel, Rastreamento, Rotas, Escala e Previsão. O [`app.py`](app.py) só monta o menu; cada página tem seu arquivo.
 
 A página **Painel** ([`painel.py`](painel.py)) lê os CSVs, monta um banco SQLite em memória e responde tudo com SQL, como no Dia 2.
 
@@ -184,6 +185,25 @@ Hipóteses fictícias: pernoite a R$ 180 por noite e frete de mercado a R$ 0,25 
 
 > O plano usava o OR-Tools para a escala. Ele foi trocado por uma regra gulosa: são só umas 12 rotas por semana, a regra é fácil de explicar, e o OR-Tools pesaria 27 MB no app online.
 
+## Previsão de atrasos e de demanda
+
+A página **Previsão** ([`previsao.py`](previsao.py)) usa machine learning com **scikit-learn**. Os modelos ficam em [`modelos.py`](modelos.py).
+
+**1. O teste honesto.** Nos 3 meses dos Dias 1 a 7, o status de cada entrega foi sorteado pelo gerador de dados. Um modelo treinado neles acerta quase como um sorteio (AUC 0,53, contra 0,50 de um chute), porque não há padrão para aprender. Por isso, o [`gerar_historico.py`](gerar_historico.py) cria um **histórico fictício de 2 anos** (3.631 entregas, em `historico_entregas.csv`), com padrões realistas plantados de propósito: chuva, distância, sábado, o furgão mais velho, crescimento das vendas e pico no fim do ano. Os dados dos Dias 1 a 7 não mudam.
+
+**2. Risco de atraso.** Uma floresta aleatória (RandomForest) treina com 18 meses e é testada nos 6 meses seguintes, que ela nunca viu.
+
+- Acerto no teste: **AUC 0,74**.
+- As 20% entregas que o modelo aponta como mais arriscadas atrasam **34%** das vezes, contra 14% na média (2,4×).
+- Ele descobriu sozinho os fatores plantados: distância, peso da carga, pedidos do furgão no dia, chuva e o furgão Verde.
+- A página tem uma calculadora de risco. Uma entrega na região Central, de 300 kg, sem chuva, dá 4%. Uma no Triângulo, no furgão Verde, com chuva, 700 kg e 3 pedidos no dia, dá 49%.
+
+**3. Demanda.** Uma regressão com tendência e época do ano prevê os kg da empresa por semana.
+
+- Nos 6 meses de teste, o modelo erra em média 1.429 kg por semana (13% da carga). O palpite simples (média das últimas 4 semanas) erra 2.124 kg: o modelo erra **33% menos**.
+- A previsão é de pico na semana de 04/01/2027, com cerca de **15% mais carga** que a média dos últimos 3 meses. Na Escala, algumas semanas já usam o sábado, então vale combinar um agregado para a virada do ano.
+- Por região, semana a semana, os números são pequenos e variam demais para prever bem. Por isso, a previsão é da empresa toda.
+
 ## Tecnologias
 
-Python · pandas · matplotlib · SQL e SQLite · folium · Streamlit · Google Colab · Git e GitHub
+Python · pandas · matplotlib · SQL e SQLite · folium · Streamlit · scikit-learn · Altair · Google Colab · Git e GitHub

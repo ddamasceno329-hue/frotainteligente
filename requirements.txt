@@ -3,3 +3,4 @@ pandas
 altair
 folium
 streamlit-folium
+scikit-learn
