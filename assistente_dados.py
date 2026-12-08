@@ -45,7 +45,8 @@ def agenda_do_furgao(escala, paradas, veiculo_id, semana):
     linhas, resumo = [], []
     for r in rotas.itertuples():
         inicio = int(r.inicio)
-        t = usado[inicio] + CARGA_H  # horas desde a saída do primeiro dia
+        comeco = usado[inicio]       # horas já usadas no dia por outra rota (o furgão chega e sai de novo)
+        t = comeco + CARGA_H         # horas desde as 07h do primeiro dia
         anterior = (FABRICA, "Contagem")
         da_rota = paradas[paradas["rota"] == r.rota].sort_values("ordem")
         for p in da_rota.itertuples():
@@ -59,12 +60,16 @@ def agenda_do_furgao(escala, paradas, veiculo_id, semana):
             })
             t += DESCARGA_H
             anterior = (ponto, p.cidade)
+        fim_t = comeco + r.horas  # quando o furgão chega de volta à fábrica
         if r.dias == 1:
             usado[inicio] += r.horas                            # a próxima rota do dia sai depois
         else:
             usado[int(r.fim)] = r.horas - JORNADA_H * (r.dias - 1)  # sobra do último dia
         resumo.append({
             "rota": r.rota, "regiao": r.regiao, "inicio": inicio, "fim": int(r.fim),
+            "hora_saida": SAIDA_H + comeco,
+            "dia_volta": int(r.fim),
+            "hora_volta": SAIDA_H + (fim_t - JORNADA_H * (int(r.fim) - inicio)),
             "dias": int(r.dias), "pernoites": int(r.pernoites), "km": round(r.km),
             "horas": r.horas, "carga_kg": int(r.carga_kg), "paradas": int(r.paradas),
             "fornecedor": r.fornecedor if r.com_retorno else None,
@@ -80,7 +85,9 @@ def texto_da_agenda(motorista, furgao, capacidade, semana, rotas, entregas):
     seg = data_do_dia(semana, 0)
     partes = [f"Motorista: {motorista} · Furgão {furgao} (leva até {capacidade} kg) · "
               f"Semana {semana} (começa na segunda {seg:%d/%m/%Y})",
-              "A fábrica fica em Contagem (MG). Saída às 07h00. "
+              "A fábrica fica em Contagem (MG). O dia de trabalho começa às 07h00 e vai até "
+              "no máximo 10 h de trabalho; depois disso o motorista pernoita na estrada. "
+              "Quando uma rota termina cedo, o furgão pode sair para outra rota no mesmo dia. "
               "Horários são estimativas (60 km/h + trânsito, 30 min por descarga)."]
     if rotas.empty:
         partes.append("Nesta semana o furgão não tem rotas escaladas (folga ou reserva).")
@@ -92,6 +99,10 @@ def texto_da_agenda(motorista, furgao, capacidade, semana, rotas, entregas):
         partes.append(
             f"\nROTA {r.rota} · {r.regiao} · {dias} · {r.dias} dia(s), {r.pernoites} pernoite(s) · "
             f"{r.km} km · {r.horas:.1f} h de trabalho · {r.carga_kg} kg em {r.paradas} parada(s)")
+        partes.append(f"  Sai da fábrica: {DIAS[r.inicio]} {data_do_dia(semana, r.inicio):%d/%m} "
+                      f"às {hora_texto(r.hora_saida)} · volta à fábrica: {DIAS[r.dia_volta]} "
+                      f"{data_do_dia(semana, r.dia_volta):%d/%m} por volta das "
+                      f"{hora_texto(r.hora_volta)}")
         for e in entregas[entregas["rota"] == r.rota].itertuples():
             partes.append(f"  - {DIAS[e.dia]} {data_do_dia(semana, e.dia):%d/%m} por volta das "
                           f"{hora_texto(e.hora)}: {e.cliente} ({e.cidade}), {e.peso_kg} kg, "
