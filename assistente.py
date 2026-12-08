@@ -59,11 +59,29 @@ def planejar():
 
 
 def ler_chave():
-    """A chave vem dos Secrets do Streamlit. Sem chave → modo demonstração."""
+    """A chave vem dos Secrets do Streamlit. Sem chave → modo demonstração.
+
+    Devolve (chave, motivo). O motivo explica por que não achou a chave,
+    mostrando só os NOMES dos Secrets, nunca os valores.
+    """
+    erro_de_formato = ("O texto dos Secrets está com erro de formato. Use uma linha assim: "
+                       'ANTHROPIC_API_KEY = "sk-ant-..." (com aspas retas).')
     try:
-        return st.secrets.get("ANTHROPIC_API_KEY")
-    except Exception:  # não existe arquivo de secrets (rodando no computador)
-        return None
+        nomes = list(st.secrets.keys())
+    except Exception as erro:
+        if "pars" in str(erro).lower():  # "Error parsing secrets file"
+            return None, erro_de_formato
+        return None, "Nenhum Secret foi encontrado neste app."
+    for nome in nomes:  # aceita o nome com letras maiúsculas ou minúsculas
+        if str(nome).strip().upper() == "ANTHROPIC_API_KEY":
+            valor = st.secrets[nome]
+            if isinstance(valor, str) and valor.strip():
+                return valor.strip(), None
+            return None, "O Secret ANTHROPIC_API_KEY existe, mas está vazio."
+    if not nomes:
+        return None, "Nenhum Secret foi encontrado neste app."
+    return None, ("Não achei ANTHROPIC_API_KEY. Nomes encontrados nos Secrets: "
+                  + ", ".join(str(n) for n in nomes))
 
 
 def responder_com_claude(chave, sistema, historico):
@@ -116,11 +134,12 @@ dia = st.sidebar.selectbox("Hoje é", range(len(DIAS)),
 hora = st.sidebar.slider("Agora são", 6, 20, 7, format="%dh")
 st.sidebar.divider()
 
-chave = ler_chave()
+chave, motivo = ler_chave()
 if chave:
     st.sidebar.success("IA ligada (Claude)")
 else:
     st.sidebar.info("Modo demonstração: sem chave da API, respostas prontas.")
+    st.sidebar.caption(motivo)
 st.sidebar.caption("Dados fictícios · projeto de estudo FrotaInteligente")
 
 rotas, entregas = agenda_do_furgao(escala, paradas, m["veiculo_id"], semana)
