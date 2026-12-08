@@ -1,0 +1,7 @@
+fornecedor_id,nome,cidade,regiao,insumo,lat,lon
+F01,Cooperativa Grãos do Cerrado,Uberlândia,Triângulo Mineiro,milho,-18.9520,-48.3010
+F02,Armazém Alto Paranaíba,Patos de Minas,Alto Paranaíba,milho,-18.6010,-46.4980
+F03,Moinho Sul Mineiro,Varginha,Sul de Minas,farelo de trigo,-21.5530,-45.4170
+F04,Cerealista do Norte,Montes Claros,Norte de Minas,sorgo,-16.7420,-43.8610
+F05,Graxaria Rio Doce,Governador Valadares,Vale do Rio Doce,farinha de carne,-18.8470,-41.9480
+F06,Embalagens Oeste,Divinópolis,Oeste,sacos de ráfia,-20.1420,-44.8820

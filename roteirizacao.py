@@ -98,10 +98,22 @@ def melhorar_ordem(rota):
     return rota
 
 
-def roteirizar(pedidos, clientes):
-    """Monta todas as rotas dos 3 meses. Devolve uma tabela de rotas e outra de paradas."""
+def roteirizar(pedidos, clientes, regioes_quinzenais=()):
+    """Monta todas as rotas dos 3 meses. Devolve uma tabela de rotas e outra de paradas.
+
+    regioes_quinzenais: regiões atendidas a cada 2 semanas (Dia 7). Os pedidos das duas
+    semanas saem juntos, na segunda semana do par. As regiões se alternam (uma nas
+    semanas pares, outra nas ímpares) para não pesar tudo na mesma semana.
+    """
     dados = pedidos.merge(clientes[["cliente_id", "nome", "lat", "lon"]], on="cliente_id")
     dados["semana"] = pd.to_datetime(dados["data"]).dt.isocalendar().week.astype(int)
+    primeira, ultima = dados["semana"].min(), dados["semana"].max()
+    for i, regiao in enumerate(regioes_quinzenais):
+        da_regiao = dados["regiao"] == regiao
+        turno = i % 2  # 0 ou 1: em qual das duas semanas a região é atendida
+        semana = dados.loc[da_regiao, "semana"]
+        inicio_do_par = primeira + turno + (semana - primeira - turno) // 2 * 2
+        dados.loc[da_regiao, "semana"] = (inicio_do_par + 1).clip(primeira, ultima)
 
     # Pedidos do mesmo cliente na mesma semana viram uma parada só
     paradas = (dados.groupby(["semana", "regiao", "cliente_id", "nome", "cidade", "lat", "lon"])

@@ -39,7 +39,7 @@ O objetivo é tornar a distribuição eficiente **com os 4 furgões atuais**, pa
 - [x] **Versão 2:** painel com mapa e filtros, publicado no Streamlit Cloud ([abrir o painel](https://frotainteligente-bomfaro.streamlit.app))
 - [x] Rastreamento simulado dos furgões no painel (página **Rastreamento**)
 - [x] Rotas por região com dia fixo, carga do furgão e ordem otimizada (página **Rotas**)
-- [ ] **Versão 3:** escala dos 4 furgões e frete de retorno
+- [x] **Versão 3:** escala dos 4 furgões e frete de retorno (página **Escala**)
 - [ ] **Versão 4:** previsão de entregas e assistente com IA para motoristas
 
 ## Como rodar
@@ -112,7 +112,7 @@ Mapa interativo ([`mapa_clientes_bom_faro.html`](mapa_clientes_bom_faro.html)) c
 
 ## Painel interativo (Streamlit)
 
-O app web é feito com **Streamlit** e tem três páginas: Painel, Rastreamento e Rotas. O [`app.py`](app.py) só monta o menu; cada página tem seu arquivo.
+O app web é feito com **Streamlit** e tem quatro páginas: Painel, Rastreamento, Rotas e Escala. O [`app.py`](app.py) só monta o menu; cada página tem seu arquivo.
 
 A página **Painel** ([`painel.py`](painel.py)) lê os CSVs, monta um banco SQLite em memória e responde tudo com SQL, como no Dia 2.
 
@@ -162,6 +162,27 @@ As regras de tempo são as mesmas do gerador de dados (60 km/h, mais saída e tr
 | Uso da frota por semana (de 200 h) | 181% | — | **82%** |
 
 **Achado:** montando as rotas de verdade, o km e o diesel caem 56% (cerca de R$ 88 mil em 3 meses), e o resultado é melhor que a estimativa do Dia 1. Hoje, o trabalho precisaria de 181% da frota. Com as rotas, cabe em 82% dos 4 furgões. Mas 66% das rotas passam de 10 h e precisam de pernoite: acima de uns 250 km da fábrica, nem uma entrega sozinha cabe num dia de ida e volta. Escalar os furgões e os dias para essas rotas é o próximo passo.
+
+## Escala dos furgões e frete de retorno
+
+A página **Escala** ([`escala.py`](escala.py)) mostra, semana a semana, qual furgão faz cada rota e em que dias, num calendário colorido por região. O cálculo fica em [`planejamento.py`](planejamento.py).
+
+- **Frete de retorno:** depois da última entrega, a rota procura um dos 6 fornecedores fictícios ([`fornecedores.csv`](fornecedores.csv)), que vendem milho, sorgo, farelo de trigo, farinha de carne e sacos. Se o desvio for de até 80 km, o furgão volta cheio de matéria-prima em vez de voltar vazio.
+- **Escala:** uma regra gulosa encaixa primeiro as rotas mais longas. Rotas de vários dias ocupam dias seguidos do mesmo furgão, com pernoite. Duas rotas curtas podem dividir um dia, e o Vermelho só leva rotas de até 1.200 kg.
+- **Entregas quinzenais:** as regiões a 380 km ou mais (Triângulo, Norte de Minas, Mucuri e Alto Paranaíba) recebem a cada 2 semanas, alternando as semanas entre elas. Na página dá para testar outros limites.
+
+| 3 meses | Hoje (1 pedido = 1 viagem) | **Plano (rotas + escala + retorno)** |
+| --- | --- | --- |
+| Diesel | R$ 155.883 | **R$ 60.523** |
+| Pernoites do motorista | R$ 42.660 | **R$ 21.240** |
+| Frete de retorno | R$ 0 | **-R$ 7.846** |
+| **Total** | **R$ 198.543** | **R$ 73.917** |
+
+Hipóteses fictícias: pernoite a R$ 180 por noite e frete de mercado a R$ 0,25 por tonelada por km.
+
+**Achado:** o plano custa 63% menos que hoje, uma economia de cerca de R$ 125 mil em 3 meses. 55% das rotas voltam carregadas; hoje, nenhuma volta. Com os 4 furgões, 10 das 13 semanas fecham de segunda a sexta. As outras precisam do sábado, e 2 rotas em 3 meses ficam para um agregado. É o primeiro sinal de quando vai valer a pena crescer a frota.
+
+> O plano usava o OR-Tools para a escala. Ele foi trocado por uma regra gulosa: são só umas 12 rotas por semana, a regra é fácil de explicar, e o OR-Tools pesaria 27 MB no app online.
 
 ## Tecnologias
 
