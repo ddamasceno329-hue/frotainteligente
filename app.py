@@ -10,6 +10,7 @@ Este arquivo só monta o menu de páginas:
 - rotas.py         → Dia 6: rotas por região (o cálculo fica em roteirizacao.py)
 - escala.py        → Dia 7: escala dos furgões e frete de retorno (cálculo em planejamento.py)
 - previsao.py      → Dia 8: previsão de atrasos e demanda (modelos em modelos.py)
+- assistente.py    → Dia 9: chat do motorista com IA (agenda em assistente_dados.py)
 """
 
 import streamlit as st
@@ -22,5 +23,6 @@ pagina = st.navigation([
     st.Page("rotas.py", title="Rotas", icon="🗺️"),
     st.Page("escala.py", title="Escala", icon="📅"),
     st.Page("previsao.py", title="Previsão", icon="🔮"),
+    st.Page("assistente.py", title="Assistente", icon="💬"),
 ])
 pagina.run()

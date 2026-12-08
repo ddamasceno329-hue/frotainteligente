@@ -4,3 +4,4 @@ altair
 folium
 streamlit-folium
 scikit-learn
+anthropic

@@ -41,7 +41,7 @@ O objetivo é tornar a distribuição eficiente **com os 4 furgões atuais**, pa
 - [x] Rotas por região com dia fixo, carga do furgão e ordem otimizada (página **Rotas**)
 - [x] **Versão 3:** escala dos 4 furgões e frete de retorno (página **Escala**)
 - [x] Previsão de atrasos e de demanda com machine learning (página **Previsão**)
-- [ ] **Versão 4:** assistente com IA para motoristas
+- [x] **Versão 4:** assistente com IA para motoristas (página **Assistente**)
 
 ## Como rodar
 
@@ -113,7 +113,7 @@ Mapa interativo ([`mapa_clientes_bom_faro.html`](mapa_clientes_bom_faro.html)) c
 
 ## Painel interativo (Streamlit)
 
-O app web é feito com **Streamlit** e tem cinco páginas: Painel, Rastreamento, Rotas, Escala e Previsão. O [`app.py`](app.py) só monta o menu; cada página tem seu arquivo.
+O app web é feito com **Streamlit** e tem seis páginas: Painel, Rastreamento, Rotas, Escala, Previsão e Assistente. O [`app.py`](app.py) só monta o menu; cada página tem seu arquivo.
 
 A página **Painel** ([`painel.py`](painel.py)) lê os CSVs, monta um banco SQLite em memória e responde tudo com SQL, como no Dia 2.
 
@@ -204,6 +204,15 @@ A página **Previsão** ([`previsao.py`](previsao.py)) usa machine learning com 
 - A previsão é de pico na semana de 04/01/2027, com cerca de **15% mais carga** que a média dos últimos 3 meses. Na Escala, algumas semanas já usam o sábado, então vale combinar um agregado para a virada do ano.
 - Por região, semana a semana, os números são pequenos e variam demais para prever bem. Por isso, a previsão é da empresa toda.
 
+## Assistente com IA para motoristas
+
+A página **Assistente** ([`assistente.py`](assistente.py)) é um chat. O motorista pergunta, por exemplo, "qual minha próxima entrega?", "vou dormir fora?" ou "tenho coleta na volta?", e recebe a resposta com os dados dele.
+
+- **De onde vêm as respostas:** o [`assistente_dados.py`](assistente_dados.py) monta a agenda da semana do furgão a partir das rotas (Dia 6) e da escala (Dia 7), com o dia e a hora estimados de cada entrega e a coleta na volta. Essa agenda, em texto, vai junto com a pergunta para o **Claude** (API da Anthropic), que escreve a resposta.
+- **Só com os dados do motorista:** a IA é instruída a usar apenas a agenda. Se a pergunta for sobre algo que não está lá (trânsito, endereço, telefone), ela diz que não sabe e indica a logística. A página mostra a agenda que a IA lê.
+- **"Agora":** na barra lateral escolhe-se o motorista, a semana, o dia e a hora, para simular o momento da pergunta.
+- **Chave da API:** fica nos *Secrets* do Streamlit (`ANTHROPIC_API_KEY`), nunca no código. Sem chave, a página funciona em **modo demonstração**, com respostas prontas para as perguntas mais comuns.
+
 ## Tecnologias
 
-Python · pandas · matplotlib · SQL e SQLite · folium · Streamlit · scikit-learn · Altair · Google Colab · Git e GitHub
+Python · pandas · matplotlib · SQL e SQLite · folium · Streamlit · scikit-learn · Altair · Claude API (Anthropic) · Google Colab · Git e GitHub
