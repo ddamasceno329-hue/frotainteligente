@@ -6,7 +6,7 @@ Sistema de gestão de frotas para uma distribuidora de ração, construído em e
 
 🚚 **Painel online:** [frotainteligente-bomfaro.streamlit.app](https://frotainteligente-bomfaro.streamlit.app)
 
-![Painel de entregas da Bom Faro Rações](imagens/painel.png)
+![Painel de entregas da Bom Faro Rações](painel.png)
 
 ## O resultado em 1 minuto
 
@@ -26,9 +26,9 @@ Além disso:
 
 | | |
 | --- | --- |
-| ![Rotas por região](imagens/rotas.png) | ![Escala dos furgões](imagens/escala.png) |
+| ![Rotas por região](rotas.png) | ![Escala dos furgões](escala.png) |
 | **Rotas:** dia fixo por região, carga do furgão e ordem otimizada | **Escala:** quem faz cada rota, em que dia, e a volta carregada |
-| ![Previsão](imagens/previsao.png) | ![Assistente do motorista](imagens/assistente.jpg) |
+| ![Previsão](previsao.png) | ![Assistente do motorista](assistente.jpg) |
 | **Previsão:** risco de atraso e demanda com scikit-learn | **Assistente:** resposta real do Claude para o motorista |
 
 ## A empresa
