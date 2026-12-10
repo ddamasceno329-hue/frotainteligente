@@ -6,6 +6,31 @@ Sistema de gestão de frotas para uma distribuidora de ração, construído em e
 
 🚚 **Painel online:** [frotainteligente-bomfaro.streamlit.app](https://frotainteligente-bomfaro.streamlit.app)
 
+![Painel de entregas da Bom Faro Rações](imagens/painel.png)
+
+## O resultado em 1 minuto
+
+Uma fábrica de ração com 4 furgões entregava cada pedido numa viagem separada: o furgão saía com 21% da carga e voltava vazio. O projeto analisou os dados, montou rotas por região, escalou os furgões na semana e aproveitou a volta para trazer matéria-prima.
+
+| 3 meses | Hoje | Com o plano |
+| --- | --- | --- |
+| Viagens | 474 | 167 rotas |
+| Km rodados | 206.548 | 90.345 (**-56%**) |
+| Custo (diesel + pernoites - frete de retorno) | R$ 198.543 | R$ 73.917 (**-63%**) |
+| Uso da frota por semana | 181% (não cabe) | 82% |
+| Rotas que voltam carregadas | 0% | 55% |
+
+Além disso:
+- **Machine learning:** um modelo aponta as entregas com mais risco de atraso (AUC 0,74), e outro prevê a carga da semana com 33% menos erro que a média simples.
+- **IA para motoristas:** um chat em que o motorista pergunta "qual minha próxima entrega?" e o Claude responde com a agenda dele.
+
+| | |
+| --- | --- |
+| ![Rotas por região](imagens/rotas.png) | ![Escala dos furgões](imagens/escala.png) |
+| **Rotas:** dia fixo por região, carga do furgão e ordem otimizada | **Escala:** quem faz cada rota, em que dia, e a volta carregada |
+| ![Previsão](imagens/previsao.png) | ![Assistente do motorista](imagens/assistente.jpg) |
+| **Previsão:** risco de atraso e demanda com scikit-learn | **Assistente:** resposta real do Claude para o motorista |
+
 ## A empresa
 
 A **Bom Faro Rações** fabrica ração para cães e gatos em Contagem (MG). Ela vende e entrega em grandes volumes para pet shops, agropecuárias e clínicas veterinárias de todo o estado de Minas Gerais.
@@ -45,7 +70,16 @@ O objetivo é tornar a distribuição eficiente **com os 4 furgões atuais**, pa
 
 ## Como rodar
 
-Precisa só do Python 3 instalado.
+O jeito mais fácil é abrir o [painel online](https://frotainteligente-bomfaro.streamlit.app). Para rodar no computador, com o Python 3 instalado:
+
+```bash
+pip install -r requirements.txt
+streamlit run app.py
+```
+
+O assistente funciona sem chave, em modo demonstração. Para ligar a IA, coloque `ANTHROPIC_API_KEY = "sua-chave"` em `.streamlit/secrets.toml` (no computador) ou nos *Secrets* do Streamlit Cloud. Nunca coloque a chave no código.
+
+Para gerar os dados de novo:
 
 ```bash
 python gerar_dados.py
@@ -211,8 +245,27 @@ A página **Assistente** ([`assistente.py`](assistente.py)) é um chat. O motori
 - **De onde vêm as respostas:** o [`assistente_dados.py`](assistente_dados.py) monta a agenda da semana do furgão a partir das rotas (Dia 6) e da escala (Dia 7), com o dia e a hora estimados de cada entrega e a coleta na volta. Essa agenda, em texto, vai junto com a pergunta para o **Claude** (API da Anthropic), que escreve a resposta.
 - **Só com os dados do motorista:** a IA é instruída a usar apenas a agenda. Se a pergunta for sobre algo que não está lá (trânsito, endereço, telefone), ela diz que não sabe e indica a logística. A página mostra a agenda que a IA lê.
 - **"Agora":** na barra lateral escolhe-se o motorista, a semana, o dia e a hora, para simular o momento da pergunta.
-- **Chave da API:** fica nos *Secrets* do Streamlit (`ANTHROPIC_API_KEY`), nunca no código. Sem chave, a página funciona em **modo demonstração**, com respostas prontas para as perguntas mais comuns.
+- **Chave da API:** fica nos *Secrets* do Streamlit (`ANTHROPIC_API_KEY`), nunca no código. Sem chave, a página funciona em **modo demonstração**, com respostas prontas para as perguntas mais comuns. Se a chave não for encontrada, a página mostra o motivo (só os nomes dos Secrets, nunca os valores).
+
+**Achado:** no primeiro teste, a IA desconfiou de duas rotas marcadas no mesmo dia. O plano estava certo: o furgão voltava de uma às 08h e saía para a outra. Mas a agenda não dizia a hora de saída e de volta. Depois que esses horários entraram na agenda, a resposta ficou certa. A IA só responde bem com os dados que recebe.
+
+## O que aprendi
+
+- **Teste honesto antes do modelo.** No histórico original, os atrasos eram sorteados, e o primeiro modelo acertou quase como um cara ou coroa (AUC 0,53). Isso mostrou que faltava padrão nos dados, e não um modelo melhor.
+- **A solução simples primeiro.** Para a escala, a ferramenta pesada de otimização (OR-Tools) deu lugar a uma regra gulosa: ela é fácil de explicar, dá conta de umas 12 rotas por semana e deixa o app leve.
+- **Conferir com o dado de verdade.** A estimativa do Dia 1 previu cerca de 51% de economia de diesel. Montando as rotas de verdade, foram 56%.
+- **Segredo fica fora do código.** A chave da API fica nos *Secrets* do Streamlit, e o app explica o que falta quando não encontra a chave.
+
+## Próximos passos
+
+- Ligar o app a pedidos reais, no lugar dos dados fictícios.
+- Usar distâncias de estrada de verdade (API de mapas), no lugar da linha reta × 1,3.
+- Testar a compra de um 5º furgão ou o uso de agregados nas semanas de pico previstas.
 
 ## Tecnologias
 
 Python · pandas · matplotlib · SQL e SQLite · folium · Streamlit · scikit-learn · Altair · Claude API (Anthropic) · Google Colab · Git e GitHub
+
+---
+
+Projeto de estudo de Denilson Damasceno. Todos os dados são fictícios.
